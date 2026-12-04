@@ -1,0 +1,71 @@
+# SpecLens
+
+**Component Replacement Copilot** — enter a part number, get an evidence-backed replacement shortlist.
+
+[![License: MIT](https://img.shields.io/github/license/wantosleep3/speclens)](LICENSE)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://datasheet-intelligence.buwygfimb.workers.dev/)
+
+SpecLens answers the question FAEs and buyers ask every day: *"This part is unavailable / too expensive / EOL — what can replace it, and can you prove it?"*
+
+Give it an MPN. It identifies the part on Mouser, reads the manufacturer's datasheet, extracts the parameters with page-level evidence, works out which parameters actually decide interchangeability, recalls real candidate parts, and grades every candidate against the original:
+
+- **Selected per customer MPN** — the original part itself
+- **Alt-same spec** — meets every key parameter, same package class
+- **Alt-upgraded spec** — meets every key parameter and beats the original on at least one
+- **Alt-similar spec** — close, but something is missing, unverified, or downgraded
+- **Not a replacement** — fails a hard parameter
+
+**Live demo:** https://datasheet-intelligence.buwygfimb.workers.dev/
+
+## Features
+
+- **Datasheet-first, not listing-first** — parameters come from the manufacturer's PDF, each with the page it was read from; click a source and the datasheet opens at that page.
+- **14 part categories** — MOSFETs, LDO regulators, op-amps, MLCC capacitors, diodes, BJTs, resistors, inductors, crystals & oscillators, LEDs, TVS / ESD protection, ferrite beads, fuses, thermistors. The category is detected automatically from the distributor's product description.
+- **Key-parameter specs** — for each part, an acceptance spec (hard / secondary, direction, tolerance) is generated and validated server-side, with deterministic per-category floors so a degraded spec can never silently drop a safety-critical parameter.
+- **Real candidate recall** — candidates are found with the Mouser Search API by part-family root, then filtered by decoded values (output voltage, capacitance, resistance, inductance, frequency, impedance…) taken from descriptions and MPN codes, because the API offers no parametric filtering.
+- **Deterministic grading** — grading is code, not vibes: the same inputs always produce the same grade, with the parameter comparison shown.
+- **Preset demo mode** — 8 hand-verified parts (2 per category across MOSFET / LDO / op-amp / MLCC) with real datasheet parameters baked in, so the demo never depends on AI quota. Any other MPN runs the live pipeline.
+
+## How it works
+
+```
+MPN ──► Mouser identity match ──► datasheet PDF ──► parse ──► parameter extraction
+                                                              (Workers AI toMarkdown
+                                                               → Docling → PDF.js)
+        ──► key-parameter spec ──► candidate recall (Mouser Search API)
+        ──► per-candidate verification ──► graded shortlist
+```
+
+The whole app — UI and API — is a single Cloudflare Worker (`src/worker.js`). See [docs/architecture.md](docs/architecture.md) for the pipeline, routes, and grading rules, and [docs/categories.md](docs/categories.md) for the category field tables.
+
+## Quick start
+
+Prerequisites: a Cloudflare account, a [Mouser Search API](https://www.mouser.com/api-search/) key, and a second Worker (or equivalent proxy) that serves Mouser product lookups.
+
+1. Create a Worker and paste `src/worker.js`, or deploy it through the Cloudflare API.
+2. Configure the bindings the code expects:
+   - `AI` — Workers AI binding (parameter extraction and key-parameter generation)
+   - `MOUSER` — service binding to the Mouser product-lookup Worker
+   - `MOUSER_SEARCH_KEY` — secret, your Mouser Search API key (candidate recall)
+   - `DOCLING_URL` — optional; leave empty to use the default document-conversion endpoint
+3. Open the Worker URL, type an MPN (try `IRLZ44N` or `IRF540NPBF`), and click **Analyze**.
+
+## Project layout
+
+```
+src/worker.js        the entire application: UI + API routes, single file
+docs/                architecture and category reference
+data/demo_data.json  source data for the 8 preset demo parts
+CHANGELOG.md         what changed in each version
+```
+
+## Known limitations
+
+- A part whose Mouser record carries **no datasheet URL** stops at the parameters step — there is nothing trustworthy to extract from. This is a data-availability limit of the distributor API, not a parser limit.
+- Extraction values can vary slightly between parse paths on multi-variant datasheets (e.g. a series-wide temperature row instead of the exact ordering-code row).
+- The live pipeline uses the Workers AI free allocation (10,000 neurons/day); the preset demo parts are unaffected.
+- Candidate recall reads the first 50 keyword results; same-value parts ranked beyond that are not recalled yet.
+
+## License
+
+Distributed under the MIT License. See [LICENSE](LICENSE) for more information.

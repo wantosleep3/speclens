@@ -1,0 +1,4172 @@
+{
+ "LM1117MPX-3.3/NOPB": {
+  "category": "ldo",
+  "pkg": "SOT-223",
+  "pages": 47,
+  "product": {
+   "input": "LM1117MPX-3.3/NOPB",
+   "requestedMpn": "LM1117MPX-3.3/NOPB",
+   "mouserPartNumber": "926-LM1117MPX3.3NOPB",
+   "manufacturerPartNumber": "LM1117MPX-3.3/NOPB",
+   "manufacturer": "Texas Instruments",
+   "description": "LDO Voltage Regulators 800MA LDO LINEAR REG A 926-LM1117MP-3.3N A 926-LM1117MP-3.3NOPB",
+   "availability": "38480 In Stock",
+   "dataSheetUrl": "https://www.ti.com/lit/ds/symlink/lm1117.pdf",
+   "dataSheetSource": "Texas Instruments official fallback",
+   "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Texas-Instruments/LM1117MPX-3.3-NOPB?qs=X1J7HmVL2ZHRbBIxXi4utg%3D%3D",
+   "status": "MATCH",
+   "matchType": "exact",
+   "requiresReview": false,
+   "warning": null
+  },
+  "extracted": {
+   "results": [
+    {
+     "parameter_key": "vout",
+     "variant": "LM1117-3.3",
+     "parameter": "Output Voltage",
+     "min": 3.267,
+     "typ": 3.3,
+     "max": 3.333,
+     "unit": "V",
+     "test_condition": null,
+     "page": 2,
+     "evidence": "0°C to 125°C 2.45 2.55LM1117-3.3IOUT = 10 mA, VIN = 5 V TJ = 25°C 3.267 3.3 3.333VLM1117-3.30 ≤ IOUT ≤ 800 mA, 4.75 V ≤ VIN≤ 10 VTJ = 25°C 3.3over the junction temperature range",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "iout",
+     "variant": null,
+     "parameter": "Output Current",
+     "min": null,
+     "typ": 800.0,
+     "max": null,
+     "unit": "mA",
+     "test_condition": "null",
+     "page": 1,
+     "evidence": "Output current: 800 mA",
+     "confidence": "low",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vin",
+     "variant": null,
+     "parameter": "Input Voltage Range",
+     "min": null,
+     "typ": null,
+     "max": 15.0,
+     "unit": "V",
+     "test_condition": "null",
+     "page": 2,
+     "evidence": "Input voltage (VIN to GND) 20 V",
+     "confidence": "low",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vdrop",
+     "variant": null,
+     "parameter": "Dropout Voltage",
+     "min": 1.1,
+     "typ": null,
+     "max": 1.2,
+     "unit": "V",
+     "test_condition": "IOUT = 100 mA, TJ = 25°C",
+     "page": 6,
+     "evidence": "VIN – VOUT Dropout voltage IOUT = 100 mA TJ = 25°C 1.1",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "iq",
+     "variant": null,
+     "parameter": "Quiescent Current",
+     "min": 5.0,
+     "typ": null,
+     "max": 10.0,
+     "unit": "mA",
+     "test_condition": "VIN ≤ 15 V, TJ = 25°C",
+     "page": 6,
+     "evidence": "Quiescent current LM1117-1.8 VIN ≤ 15 V TJ = 25°C 5 10",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "psrr",
+     "variant": null,
+     "parameter": "Power Supply Rejection Ratio",
+     "min": 60.0,
+     "typ": 75.0,
+     "max": null,
+     "unit": "dB",
+     "test_condition": "fRIPPLE = 120 Hz, VIN – VOUT = 3 V, VRIPPLE = 1 VPP, TJ = 25°C",
+     "page": 6,
+     "evidence": "Ripple regulation fRIPPLE = 120 Hz, VIN – VOUT = 3 V VRIPPLE = 1 VPP TJ = 25°C 75",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "line_reg",
+     "variant": null,
+     "parameter": "Line Regulation",
+     "min": 0.035,
+     "typ": null,
+     "max": 0.2,
+     "unit": "%",
+     "test_condition": "IOUT = 10 mA, 1.5 V ≤ VIN – VOUT ≤ 13.75 V, TJ = 25°C",
+     "page": 5,
+     "evidence": "ΔVOUT Line regulation LM1117-ADJ IOUT = 10mA, 1.5V ≤ VIN-VOUT ≤ 13.75V TJ = 25°C 0.035%",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "load_reg",
+     "variant": null,
+     "parameter": "Load Regulation",
+     "min": null,
+     "typ": null,
+     "max": 0.4,
+     "unit": "%",
+     "test_condition": "VIN – VOUT = 3 V, 10 ≤ IOUT ≤ 800 mA, TJ = 25°C",
+     "page": 6,
+     "evidence": "ΔVOUT Load regulation LM1117-ADJ VIN – VOUT = 3 V, 10 ≤ IOUT ≤ 800 mA TJ = 25°C 0.2%",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "t_range",
+     "variant": null,
+     "parameter": "Operating Temperature Range",
+     "min": 0.0,
+     "typ": null,
+     "max": 125.0,
+     "unit": "°C",
+     "test_condition": "null",
+     "page": 1,
+     "evidence": "Temperature range: – LM1117: 0°C to +125°C",
+     "confidence": "low",
+     "evidence_match": false
+    }
+   ],
+   "stats": {
+    "extracted": 9,
+    "evidence_matched": 3,
+    "needs_review": 6,
+    "required_missing": 0
+   },
+   "missing_required": []
+  },
+  "keySpec": {
+   "key_params": [
+    {
+     "parameter": "Output Voltage",
+     "importance": "hard",
+     "direction": "equal",
+     "tolerance_pct": 2,
+     "reason": "Fixed-output LDO: the rail voltage is the part's identity; a different VOUT is a different part."
+    },
+    {
+     "parameter": "Output Current",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Candidate must supply at least the original 800 mA load capability."
+    },
+    {
+     "parameter": "Input Voltage Range",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Candidate must tolerate at least the original maximum input voltage."
+    },
+    {
+     "parameter": "Dropout Voltage",
+     "importance": "secondary",
+     "direction": "at_most",
+     "tolerance_pct": 10,
+     "reason": "Lower dropout gives more headroom; compared at similar load current."
+    },
+    {
+     "parameter": "Power Supply Rejection Ratio",
+     "importance": "secondary",
+     "direction": "at_least",
+     "tolerance_pct": 10,
+     "reason": "Higher PSRR keeps rail noise at or below the original design."
+    }
+   ]
+  },
+  "candParams": {
+   "NCP1117ST33T3G": {
+    "pkg": "SOT-223",
+    "results": [
+     {
+      "parameter_key": "vout",
+      "parameter": "Output Voltage",
+      "min": 3.235,
+      "typ": 3.3,
+      "max": 3.365,
+      "unit": "V",
+      "test_condition": "Vin = 4.75 V to 10 V, Iout = 0 mA to 800 mA",
+      "page": 3,
+      "evidence": "Vout 3.235 3.3 3.365 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "iout",
+      "parameter": "Output Current",
+      "min": 0.0,
+      "typ": 1.0,
+      "max": 1.0,
+      "unit": "A",
+      "test_condition": "Vin greater than 12 V",
+      "page": 2,
+      "evidence": "The regulator output current must not exceed 1.0 A with Vin greater than 12 V.",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vin",
+      "parameter": "Input Voltage Range",
+      "min": 4.75,
+      "typ": null,
+      "max": 20.0,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Input Voltage (Note 1) Vin 20 V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vdrop",
+      "parameter": "Dropout Voltage",
+      "min": 0.95,
+      "typ": 1.01,
+      "max": 1.2,
+      "unit": "V",
+      "test_condition": "Iout = 100 mA, Iout = 500 mA, Iout = 800 mA",
+      "page": 3,
+      "evidence": "Vin−Vout − 0.95 1.01 1.07 1.10 1.15 1.20 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "iq",
+      "parameter": "Quiescent Current",
+      "min": 4.2,
+      "typ": null,
+      "max": 10.0,
+      "unit": "mA",
+      "test_condition": "Vin = 11.5 V, Vin = 11.8 V, Vin = 11.9 V, Vin = 12 V, Vin = 10 V, Vin = 10 V, Vin = 15 V, Vin = 15 V, Vin = 20 V",
+      "page": 4,
+      "evidence": "IQ − − − − − − − − − 3.6 4.2 4.3 4.5 5.2 5.5 6.0 6.0 6.0 10 10 10 10 10 10 10 10 10 mA",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "psrr",
+      "parameter": "Power Supply Rejection Ratio",
+      "min": 50.0,
+      "typ": null,
+      "max": 73.0,
+      "unit": "dB",
+      "test_condition": "Vin−Vout = 6.4 V, Iout = 500 mA, 10 Vpp 120 Hz Sinewave, fripple = 120 Hz",
+      "page": 3,
+      "evidence": "RR 67 66 66 66 64 62 62 60 57 50 73 72 70 72 70 68 68 64 61 54 − − − − − − − − − dB",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "line_reg",
+      "parameter": "Line Regulation",
+      "min": -0.04,
+      "typ": 0.1,
+      "max": null,
+      "unit": "%/V",
+      "test_condition": "Vin = 2.75 V to 16.25 V, Iout = 10 mA",
+      "page": 2,
+      "evidence": "Regline − 0.04 0.1 %",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "load_reg",
+      "parameter": "Load Regulation",
+      "min": -0.2,
+      "typ": 0.4,
+      "max": null,
+      "unit": "%",
+      "test_condition": "Iout = 10 mA to 800 mA, Vin = 4.25 V",
+      "page": 2,
+      "evidence": "Regline − 0.2 0.4 %",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": 0.0,
+      "typ": null,
+      "max": 125.0,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "Operating Ambient Temperature Range TA 0 to +125 −40 to +125 −40 to +125 °C",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "AP1117E33G-13": {
+    "pkg": "SOT-223",
+    "results": [
+     {
+      "parameter_key": "vout",
+      "variant": "AP1117-3.3",
+      "parameter": "Output Voltage",
+      "min": 3.235,
+      "typ": 3.3,
+      "max": 3.365,
+      "unit": "V",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "| Output Voltage    | AP1117-3.3   | I OUT = 10mA, T A = +25°C, 4.8V ≤ V IN ≤ 12V                    | 3.235 | 3.300 |  3.365 | V      |",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "iout",
+      "variant": null,
+      "parameter": "Output Current",
+      "min": 10.0,
+      "typ": 800.0,
+      "max": 1000.0,
+      "unit": "mA",
+      "test_condition": "TA = +25°C, (V IN - OUT ) = 1.5V",
+      "page": 2,
+      "evidence": "Dropout Voltage (V IN -V OUT ) | AP1117-ADJ/1.5/1.8 2.5/3.3/5.0 | I OUT = 800mA,  V OUT = 1% V OUT 0°C ≤ T J ≤ +125°C | - | 1.2 | 1.3 | V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vin",
+      "variant": null,
+      "parameter": "Input Voltage Range",
+      "min": -0.3,
+      "typ": null,
+      "max": 18.0,
+      "unit": "V",
+      "test_condition": "DC Supply Voltage",
+      "page": 1,
+      "evidence": "| V IN | DC Supply Voltage | -0.3 to +18 | V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vdrop",
+      "variant": null,
+      "parameter": "Dropout Voltage",
+      "min": null,
+      "typ": 1.3,
+      "max": 1.4,
+      "unit": "V",
+      "test_condition": "I OUT = 1A,  V OUT = 1% V OUT",
+      "page": 2,
+      "evidence": "Dropout Voltage (V IN -V OUT ) | AP1117-ADJ/1.5/1.8 2.5/3.3/5.0 | I OUT = 1A,  V OUT = 1% V OUT | 0°C ≤ T J ≤ +125°C | - | 1.3 | 1.4 | V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "t_range",
+      "variant": null,
+      "parameter": "Operating Temperature Range",
+      "min": 0.0,
+      "typ": null,
+      "max": 125.0,
+      "unit": "°C",
+      "test_condition": "Operating Junction Temperature Range",
+      "page": 1,
+      "evidence": "| T OP | Operating Junction Temperature Range | AP1117 | 0 | +125 | °C",
+      "confidence": "low",
+      "evidence_match": true
+     }
+    ]
+   },
+   "LM1117IMP-3.3/NOPB": {
+    "pkg": "SOT-223",
+    "results": [
+     {
+      "parameter_key": "vout",
+      "variant": "LM1117-3.3",
+      "parameter": "Output Voltage",
+      "min": 3.267,
+      "typ": 3.3,
+      "max": 3.333,
+      "unit": "V",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "0°C to 125°C 2.45 2.55LM1117-3.3IOUT = 10 mA, VIN = 5 V TJ = 25°C 3.267 3.3 3.333VLM1117-3.30 ≤ IOUT ≤ 800 mA, 4.75 V ≤ VIN≤ 10 VTJ = 25°C 3.3over the junction temperature range",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "iout",
+      "variant": null,
+      "parameter": "Output Current",
+      "min": null,
+      "typ": 800.0,
+      "max": null,
+      "unit": "mA",
+      "test_condition": "null",
+      "page": 1,
+      "evidence": "Output current: 800 mA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vin",
+      "variant": null,
+      "parameter": "Input Voltage Range",
+      "min": null,
+      "typ": null,
+      "max": 15.0,
+      "unit": "V",
+      "test_condition": "null",
+      "page": 2,
+      "evidence": "Input voltage (VIN to GND) 20 V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vdrop",
+      "variant": null,
+      "parameter": "Dropout Voltage",
+      "min": 1.1,
+      "typ": null,
+      "max": 1.2,
+      "unit": "V",
+      "test_condition": "IOUT = 100 mA, TJ = 25°C",
+      "page": 6,
+      "evidence": "VIN – VOUT Dropout voltage IOUT = 100 mA TJ = 25°C 1.1",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "iq",
+      "variant": null,
+      "parameter": "Quiescent Current",
+      "min": 5.0,
+      "typ": null,
+      "max": 10.0,
+      "unit": "mA",
+      "test_condition": "VIN ≤ 15 V, TJ = 25°C",
+      "page": 6,
+      "evidence": "Quiescent current LM1117-1.8 VIN ≤ 15 V TJ = 25°C 5 10",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "psrr",
+      "variant": null,
+      "parameter": "Power Supply Rejection Ratio",
+      "min": 60.0,
+      "typ": 75.0,
+      "max": null,
+      "unit": "dB",
+      "test_condition": "fRIPPLE = 120 Hz, VIN – VOUT = 3 V, VRIPPLE = 1 VPP, TJ = 25°C",
+      "page": 6,
+      "evidence": "Ripple regulation fRIPPLE = 120 Hz, VIN – VOUT = 3 V VRIPPLE = 1 VPP TJ = 25°C 75",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "line_reg",
+      "variant": null,
+      "parameter": "Line Regulation",
+      "min": 0.035,
+      "typ": null,
+      "max": 0.2,
+      "unit": "%",
+      "test_condition": "IOUT = 10 mA, 1.5 V ≤ VIN – VOUT ≤ 13.75 V, TJ = 25°C",
+      "page": 5,
+      "evidence": "ΔVOUT Line regulation LM1117-ADJ IOUT = 10mA, 1.5V ≤ VIN-VOUT ≤ 13.75V TJ = 25°C 0.035%",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "load_reg",
+      "variant": null,
+      "parameter": "Load Regulation",
+      "min": null,
+      "typ": null,
+      "max": 0.4,
+      "unit": "%",
+      "test_condition": "VIN – VOUT = 3 V, 10 ≤ IOUT ≤ 800 mA, TJ = 25°C",
+      "page": 6,
+      "evidence": "ΔVOUT Load regulation LM1117-ADJ VIN – VOUT = 3 V, 10 ≤ IOUT ≤ 800 mA TJ = 25°C 0.2%",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "variant": null,
+      "parameter": "Operating Temperature Range",
+      "min": 0.0,
+      "typ": null,
+      "max": 125.0,
+      "unit": "°C",
+      "test_condition": "null",
+      "page": 1,
+      "evidence": "Temperature range: – LM1117: 0°C to +125°C",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   }
+  },
+  "candMeta": {
+   "LM1117IMP-3.3/NOPB": {
+    "probe": "LM1117IMP-3.3/NOPB",
+    "mpn": "LM1117IMP-3.3/NOPB",
+    "manufacturer": "Texas Instruments",
+    "mouserPartNumber": "926-LM1117IMP3.3NOPB",
+    "description": "LDO Voltage Regulators 800MA LDO LINEAR REG A 926-LM1117IMPX33N A 926-LM1117IMPX33NOPB",
+    "availability": "5133 In Stock",
+    "dataSheetUrl": "https://www.ti.com/lit/ds/symlink/lm1117.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Texas-Instruments/LM1117IMP-3.3-NOPB?qs=X1J7HmVL2ZFbpN1TgOsjYQ%3D%3D",
+    "isOriginal": false
+   }
+  }
+ },
+ "IRLZ44N": {
+  "category": "mosfet",
+  "pkg": "TO-220",
+  "pages": 10,
+  "product": {
+   "input": "IRLZ44N",
+   "requestedMpn": "IRLZ44N",
+   "mouserPartNumber": "942-IRLZ44NPBF",
+   "manufacturerPartNumber": "IRLZ44N",
+   "manufacturer": "Infineon Technologies",
+   "description": "MOSFETs MOSFT 55V 47A 22mOhm 32nC LogLvlAB · TO-220",
+   "availability": "91576 In Stock",
+   "dataSheetUrl": "https://www.mouser.com/datasheet/3/70/2/infineon_irlz44npbf_datasheet_en.pdf",
+   "dataSheetSource": "Mouser",
+   "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Infineon-Technologies/IRLZ44NPBF?qs=9%252BKlkBgLFf15OZZk%252BD0ibg%3D%3D",
+   "status": "NEAR_MATCH",
+   "matchType": "suffix_variant",
+   "requiresReview": true,
+   "warning": "Mouser returned a suffix variant, not an exact MPN match. Confirm packaging and ordering suffix before using this datasheet."
+  },
+  "extracted": {
+   "results": [
+    {
+     "parameter_key": "vds",
+     "parameter": "Drain–Source Voltage",
+     "min": null,
+     "typ": null,
+     "max": 55.0,
+     "unit": "V",
+     "test_condition": "V GS = 0V, I D = 250 A",
+     "page": 2,
+     "evidence": "| V (BR)DSS | Drain-to-Source Breakdown Voltage | 55 | | | V | V GS = 0V, I D = 250 A",
+     "confidence": "low",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vgs",
+     "parameter": "Gate–Source Voltage",
+     "min": null,
+     "typ": null,
+     "max": 16.0,
+     "unit": "V",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "| V GS | Gate-to-Source Voltage | 16 | | | V |",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "vgs_th",
+     "parameter": "Gate Threshold Voltage",
+     "min": 1.0,
+     "typ": null,
+     "max": 2.0,
+     "unit": "V",
+     "test_condition": "V DS = V GS, I D = 250 A",
+     "page": 2,
+     "evidence": "| V GS(th) | Gate Threshold Voltage | 1.0 | | 2.0 | V | V DS = V GS, I D = 250 A",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "id",
+     "parameter": "Continuous Drain Current",
+     "min": null,
+     "typ": null,
+     "max": 47.0,
+     "unit": "A",
+     "test_condition": "V GS @ 10V",
+     "page": 1,
+     "evidence": "| I D @ T C = 25 C | Continuous Drain Current, V GS @ 10V | 47 | | | A |",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "rds_on",
+     "parameter": "On-State Drain–Source Resistance",
+     "min": null,
+     "typ": 22.0,
+     "max": null,
+     "unit": "mΩ",
+     "test_condition": "V GS = 10V, I D = 25A",
+     "page": 1,
+     "evidence": "R DS(on) = 0.022 Ω",
+     "confidence": "low",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "qg",
+     "parameter": "Total Gate Charge",
+     "min": null,
+     "typ": null,
+     "max": 48.0,
+     "unit": "nC",
+     "test_condition": "I D = 25A",
+     "page": 2,
+     "evidence": "| Q g | Total Gate Charge | | | 48 | nC | I D = 25A",
+     "confidence": "low",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "ciss",
+     "parameter": "Input Capacitance",
+     "min": null,
+     "typ": 1700.0,
+     "max": null,
+     "unit": "pF",
+     "test_condition": "V GS = 0V",
+     "page": 2,
+     "evidence": "| C iss | Input Capacitance | | 1700 | | pF | V GS = 0V",
+     "confidence": "low",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "coss",
+     "parameter": "Output Capacitance",
+     "min": null,
+     "typ": 400.0,
+     "max": null,
+     "unit": "pF",
+     "test_condition": "V DS = 25V",
+     "page": 3,
+     "evidence": "| C oss | Output Capacitance | | 400 | | pF | V DS = 25V",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "crss",
+     "parameter": "Reverse Transfer Capacitance",
+     "min": null,
+     "typ": 150.0,
+     "max": null,
+     "unit": "pF",
+     "test_condition": "= 1.0MHz",
+     "page": 3,
+     "evidence": "| C rss | Reverse Transfer Capacitance | | 150 | | pF | = 1.0MHz",
+     "confidence": "low",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "rth_ja",
+     "parameter": "Thermal Resistance",
+     "min": null,
+     "typ": null,
+     "max": 62.0,
+     "unit": "°C/W",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "| R θ JA | Junction-to-Ambient | | | 62 | |",
+     "confidence": "low",
+     "evidence_match": true
+    }
+   ],
+   "stats": {
+    "extracted": 10,
+    "evidence_matched": 6,
+    "needs_review": 4,
+    "required_missing": 0
+   },
+   "missing_required": []
+  },
+  "keySpec": {
+   "key_params": [
+    {
+     "parameter": "Drain–Source Voltage",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Breakdown voltage is a safety floor; a lower-voltage FET cannot take the original bus voltage."
+    },
+    {
+     "parameter": "Continuous Drain Current",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Candidate must carry at least the original continuous current in its own package."
+    },
+    {
+     "parameter": "On-State Drain–Source Resistance",
+     "importance": "hard",
+     "direction": "at_most",
+     "tolerance_pct": 10,
+     "reason": "RDS(on) sets conduction loss and heating; higher resistance is not a drop-in equal."
+    },
+    {
+     "parameter": "Gate Threshold Voltage",
+     "importance": "secondary",
+     "direction": "equal",
+     "tolerance_pct": 25,
+     "reason": "Logic-level drive compatibility; window should stay close to the original 1–2 V."
+    }
+   ]
+  },
+  "candParams": {
+   "IRLZ44NPBF": {
+    "pkg": "TO-220",
+    "results": [
+     {
+      "parameter_key": "vds",
+      "parameter": "Drain–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 55.0,
+      "unit": "V",
+      "test_condition": "V GS = 0V, I D = 250 A",
+      "page": 2,
+      "evidence": "| V (BR)DSS | Drain-to-Source Breakdown Voltage | 55 | | | V | V GS = 0V, I D = 250 A",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vgs",
+      "parameter": "Gate–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 16.0,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "| V GS | Gate-to-Source Voltage | 16 | | | V |",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vgs_th",
+      "parameter": "Gate Threshold Voltage",
+      "min": 1.0,
+      "typ": null,
+      "max": 2.0,
+      "unit": "V",
+      "test_condition": "V DS = V GS, I D = 250 A",
+      "page": 2,
+      "evidence": "| V GS(th) | Gate Threshold Voltage | 1.0 | | 2.0 | V | V DS = V GS, I D = 250 A",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "id",
+      "parameter": "Continuous Drain Current",
+      "min": null,
+      "typ": null,
+      "max": 47.0,
+      "unit": "A",
+      "test_condition": "V GS @ 10V",
+      "page": 1,
+      "evidence": "| I D @ T C = 25 C | Continuous Drain Current, V GS @ 10V | 47 | | | A |",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "rds_on",
+      "parameter": "On-State Drain–Source Resistance",
+      "min": null,
+      "typ": 22.0,
+      "max": null,
+      "unit": "mΩ",
+      "test_condition": "V GS = 10V, I D = 25A",
+      "page": 1,
+      "evidence": "R DS(on) = 0.022 Ω",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "qg",
+      "parameter": "Total Gate Charge",
+      "min": null,
+      "typ": null,
+      "max": 48.0,
+      "unit": "nC",
+      "test_condition": "I D = 25A",
+      "page": 2,
+      "evidence": "| Q g | Total Gate Charge | | | 48 | nC | I D = 25A",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "ciss",
+      "parameter": "Input Capacitance",
+      "min": null,
+      "typ": 1700.0,
+      "max": null,
+      "unit": "pF",
+      "test_condition": "V GS = 0V",
+      "page": 2,
+      "evidence": "| C iss | Input Capacitance | | 1700 | | pF | V GS = 0V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "coss",
+      "parameter": "Output Capacitance",
+      "min": null,
+      "typ": 400.0,
+      "max": null,
+      "unit": "pF",
+      "test_condition": "V DS = 25V",
+      "page": 3,
+      "evidence": "| C oss | Output Capacitance | | 400 | | pF | V DS = 25V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "crss",
+      "parameter": "Reverse Transfer Capacitance",
+      "min": null,
+      "typ": 150.0,
+      "max": null,
+      "unit": "pF",
+      "test_condition": "= 1.0MHz",
+      "page": 3,
+      "evidence": "| C rss | Reverse Transfer Capacitance | | 150 | | pF | = 1.0MHz",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "rth_ja",
+      "parameter": "Thermal Resistance",
+      "min": null,
+      "typ": null,
+      "max": 62.0,
+      "unit": "°C/W",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "| R θ JA | Junction-to-Ambient | | | 62 | |",
+      "confidence": "low",
+      "evidence_match": true
+     }
+    ]
+   },
+   "IRLB4030PBF": {
+    "pkg": "TO-220",
+    "results": [
+     {
+      "parameter_key": "vds",
+      "variant": null,
+      "parameter": "Drain–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 100,
+      "unit": "V",
+      "test_condition": "VGS = 0V, ID = 250µA",
+      "page": 1,
+      "evidence": "VDSS 100V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vgs",
+      "variant": null,
+      "parameter": "Gate–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 16,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VGS Gate-to-Source Voltage ±16 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vgs_th",
+      "variant": null,
+      "parameter": "Gate Threshold Voltage",
+      "min": 1.0,
+      "typ": null,
+      "max": 2.5,
+      "unit": "V",
+      "test_condition": "VDS = VGS, ID = 250µA",
+      "page": 2,
+      "evidence": "VGS(th) Gate Threshold Voltage 1.0 ––– 2.5 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "id",
+      "variant": null,
+      "parameter": "Continuous Drain Current",
+      "min": null,
+      "typ": null,
+      "max": 180,
+      "unit": "A",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "ID @ TC = 25°C Continuous Drain Current, VGS @ 10V 180 A",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "rds_on",
+      "variant": null,
+      "parameter": "On-State Drain–Source Resistance",
+      "min": null,
+      "typ": 3.4,
+      "max": 4.3,
+      "unit": "mΩ",
+      "test_condition": "VGS = 10V, ID = 110A",
+      "page": 2,
+      "evidence": "RDS(on) ––– 3.4 4.3 mΩ",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "qg",
+      "variant": null,
+      "parameter": "Total Gate Charge",
+      "min": null,
+      "typ": 87,
+      "max": 130,
+      "unit": "nC",
+      "test_condition": "ID = 110A, VDS = 50V",
+      "page": 2,
+      "evidence": "Qg Total Gate Charge ––– 87 130 nC",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "rth_ja",
+      "variant": null,
+      "parameter": "Thermal Resistance",
+      "min": null,
+      "typ": null,
+      "max": 62,
+      "unit": "°C/W",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "RθJA Junction-to-Ambient ––– 62 °C/W",
+      "confidence": "high",
+      "evidence_match": true
+     }
+    ]
+   },
+   "IRLR3705ZTRPBF": {
+    "pkg": "TO-252",
+    "results": [
+     {
+      "parameter_key": "vds",
+      "variant": null,
+      "parameter": "Drain–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 55,
+      "unit": "V",
+      "test_condition": "VGS = 0V, ID = 250µA",
+      "page": 2,
+      "evidence": "V(BR)DSS Drain-to-Source Breakdown Voltage 55 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vgs",
+      "variant": null,
+      "parameter": "Gate–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 16,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VGS Gate-to-Source Voltage ±16 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vgs_th",
+      "variant": null,
+      "parameter": "Gate Threshold Voltage",
+      "min": 1.0,
+      "typ": null,
+      "max": 3.0,
+      "unit": "V",
+      "test_condition": "VDS = VGS, ID = 250µA",
+      "page": 2,
+      "evidence": "VGS(th) Gate Threshold Voltage 1.0 ––– 3.0 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "id",
+      "variant": null,
+      "parameter": "Continuous Drain Current",
+      "min": null,
+      "typ": null,
+      "max": 42,
+      "unit": "A",
+      "test_condition": "D-Pak package limited",
+      "page": 1,
+      "evidence": "ID @ TC = 25°C Continuous Drain Current, VGS @ 10V (Package Limited) 42 A",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "rds_on",
+      "variant": null,
+      "parameter": "On-State Drain–Source Resistance",
+      "min": null,
+      "typ": 6.5,
+      "max": 8.0,
+      "unit": "mΩ",
+      "test_condition": "VGS = 10V, ID = 42A",
+      "page": 2,
+      "evidence": "RDS(on) ––– 6.5 8.0 mΩ",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "qg",
+      "variant": null,
+      "parameter": "Total Gate Charge",
+      "min": null,
+      "typ": 44,
+      "max": 66,
+      "unit": "nC",
+      "test_condition": "ID = 42A, VDS = 44V",
+      "page": 2,
+      "evidence": "Qg Total Gate Charge ––– 44 66 nC",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "ciss",
+      "variant": null,
+      "parameter": "Input Capacitance",
+      "min": null,
+      "typ": 2900,
+      "max": null,
+      "unit": "pF",
+      "test_condition": "VGS = 0V, VDS = 25V",
+      "page": 2,
+      "evidence": "Ciss Input Capacitance ––– 2900 pF",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "coss",
+      "variant": null,
+      "parameter": "Output Capacitance",
+      "min": null,
+      "typ": 420,
+      "max": null,
+      "unit": "pF",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "Coss Output Capacitance ––– 420 pF",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "crss",
+      "variant": null,
+      "parameter": "Reverse Transfer Capacitance",
+      "min": null,
+      "typ": 230,
+      "max": null,
+      "unit": "pF",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "Crss Reverse Transfer Capacitance ––– 230 pF",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "rth_ja",
+      "variant": null,
+      "parameter": "Thermal Resistance",
+      "min": null,
+      "typ": null,
+      "max": 40,
+      "unit": "°C/W",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "RθJA Junction-to-Ambient (PCB mount) ––– 40 °C/W",
+      "confidence": "high",
+      "evidence_match": true
+     }
+    ]
+   },
+   "IRLB8314PBF": {
+    "pkg": "TO-220",
+    "results": [
+     {
+      "parameter_key": "vds",
+      "variant": null,
+      "parameter": "Drain–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 30,
+      "unit": "V",
+      "test_condition": "VGS = 0V, ID = 250µA",
+      "page": 2,
+      "evidence": "BVDSS Drain-to-Source Breakdown Voltage 30 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vgs",
+      "variant": null,
+      "parameter": "Gate–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 20,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VGS Gate-to-Source Voltage ±20 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vgs_th",
+      "variant": null,
+      "parameter": "Gate Threshold Voltage",
+      "min": 1.2,
+      "typ": 1.7,
+      "max": 2.2,
+      "unit": "V",
+      "test_condition": "VDS = VGS, ID = 100µA",
+      "page": 2,
+      "evidence": "VGS(th) Gate Threshold Voltage 1.2 1.7 2.2 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "id",
+      "variant": null,
+      "parameter": "Continuous Drain Current",
+      "min": null,
+      "typ": null,
+      "max": 130,
+      "unit": "A",
+      "test_condition": "Package limited; silicon limited 171 A",
+      "page": 1,
+      "evidence": "ID @ TC = 25°C Continuous Drain Current (Package Limited) 130 A",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "rds_on",
+      "variant": null,
+      "parameter": "On-State Drain–Source Resistance",
+      "min": null,
+      "typ": 1.9,
+      "max": 2.4,
+      "unit": "mΩ",
+      "test_condition": "VGS = 10V, ID = 68A",
+      "page": 2,
+      "evidence": "RDS(on) ––– 1.9 2.4 mΩ",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "qg",
+      "variant": null,
+      "parameter": "Total Gate Charge",
+      "min": null,
+      "typ": 40,
+      "max": 60,
+      "unit": "nC",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "Qg Total Gate Charge ––– 40 60 nC",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "rth_ja",
+      "variant": null,
+      "parameter": "Thermal Resistance",
+      "min": null,
+      "typ": null,
+      "max": 62,
+      "unit": "°C/W",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "RJA Junction-to-Ambient ––– 62 °C/W",
+      "confidence": "high",
+      "evidence_match": true
+     }
+    ]
+   }
+  },
+  "candMeta": {
+   "IRLB4030PBF": {
+    "probe": "IRLB4030PBF",
+    "mpn": "IRLB4030PBF",
+    "manufacturer": "Infineon Technologies",
+    "mouserPartNumber": "942-IRLB4030PBF",
+    "description": "MOSFETs MOSFT 100V 180A 4.3mOhm 87nC",
+    "availability": "3946 In Stock",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/70/2/infineon_irlb4030pbf_datasheet_en.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Infineon-Technologies/IRLB4030PBF?qs=9%252BKlkBgLFf3QS9eQ%252B0aQ9Q%3D%3D",
+    "isOriginal": false
+   },
+   "IRLR3705ZTRPBF": {
+    "probe": "IRLR3705ZTRPBF",
+    "mpn": "IRLR3705ZTRPBF",
+    "manufacturer": "Infineon Technologies",
+    "mouserPartNumber": "942-IRLR3705ZTRPBF",
+    "description": "MOSFETs MOSFT 55V 89A 8mOhm 44nC Log Lvl",
+    "availability": "8667 In Stock",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/70/1/infineon_irlr3705z_datasheet_en.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Infineon-Technologies/IRLR3705ZTRPBF?qs=9%252BKlkBgLFf2PBfDHjwbK5Q%3D%3D",
+    "isOriginal": false
+   },
+   "IRLB8314PBF": {
+    "probe": "IRLB8314PBF",
+    "mpn": "IRLB8314PBF",
+    "manufacturer": "Infineon Technologies",
+    "mouserPartNumber": "942-IRLB8314PBF",
+    "description": "MOSFETs IR FET UP TO 60V",
+    "availability": "5411 In Stock",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/70/2/infineon_irlb8314_datasheet_en.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Infineon-Technologies/IRLB8314PBF?qs=7jf4hlN%252BSJCsWzP%252BFkxXbQ%3D%3D",
+    "isOriginal": false
+   },
+   "IRLZ44NPBF": {
+    "probe": "IRLZ44NPBF",
+    "mpn": "IRLZ44NPBF",
+    "manufacturer": "Infineon Technologies",
+    "mouserPartNumber": "942-IRLZ44NPBF",
+    "description": "MOSFETs MOSFT 55V 47A 22mOhm 32nC LogLvlAB",
+    "availability": "91425 In Stock",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/70/2/infineon_irlz44npbf_datasheet_en.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Infineon-Technologies/IRLZ44NPBF?qs=9%252BKlkBgLFf15OZZk%252BD0ibg%3D%3D",
+    "isOriginal": false
+   }
+  }
+ },
+ "LM358DR": {
+  "category": "opamp",
+  "pkg": "SOIC-8",
+  "pages": 68,
+  "product": {
+   "input": "LM358DR",
+   "requestedMpn": "LM358DR",
+   "mouserPartNumber": "595-LM358DR",
+   "manufacturerPartNumber": "LM358DR",
+   "manufacturer": "Texas Instruments",
+   "description": "Operational Amplifiers - Op Amps Dual Op Amp",
+   "availability": "42440 In Stock",
+   "dataSheetUrl": "https://www.ti.com/lit/ds/symlink/lm358.pdf",
+   "dataSheetSource": "Texas Instruments official fallback",
+   "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Texas-Instruments/LM358DR?qs=Zu35EjizYSSY6pJ37yjmHA%3D%3D",
+   "status": "MATCH",
+   "matchType": "exact",
+   "requiresReview": false,
+   "warning": null
+  },
+  "extracted": {
+   "results": [
+    {
+     "parameter_key": "vcc",
+     "variant": null,
+     "parameter": "Supply Voltage Range",
+     "min": 3,
+     "typ": null,
+     "max": 32,
+     "unit": "V",
+     "test_condition": "Electrical characteristics tested VS = 5 V to 30 V",
+     "page": 10,
+     "evidence": "Single supply operation 3 V to 32 V; absolute maximum VCC = 32 V",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "gbw",
+     "variant": null,
+     "parameter": "Gain Bandwidth Product",
+     "min": null,
+     "typ": 0.7,
+     "max": null,
+     "unit": "MHz",
+     "test_condition": null,
+     "page": 10,
+     "evidence": "GBW Gain bandwidth product 0.7 MHz",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "sr",
+     "variant": null,
+     "parameter": "Slew Rate",
+     "min": null,
+     "typ": 0.3,
+     "max": null,
+     "unit": "V/µs",
+     "test_condition": null,
+     "page": 10,
+     "evidence": "SR Slew rate G = +1 0.3 V/µs",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vos",
+     "variant": null,
+     "parameter": "Input Offset Voltage",
+     "min": null,
+     "typ": null,
+     "max": 7,
+     "unit": "mV",
+     "test_condition": "Guaranteed maximum used for cross-vendor comparison, TA = 25°C",
+     "page": 10,
+     "evidence": "VOS Input offset voltage LM358 3 typ, 7 max mV",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "ib",
+     "variant": null,
+     "parameter": "Input Bias Current",
+     "min": null,
+     "typ": -20,
+     "max": -250,
+     "unit": "nA",
+     "test_condition": null,
+     "page": 10,
+     "evidence": "IB Input bias current LM358 –20 typ, –250 max nA",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "iout",
+     "variant": null,
+     "parameter": "Output Current",
+     "min": null,
+     "typ": -20,
+     "max": -30,
+     "unit": "mA",
+     "test_condition": "VS = 15 V, VO = 0 V",
+     "page": 10,
+     "evidence": "IO Output current, source –20 typ, –30 max mA",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "cmrr",
+     "variant": null,
+     "parameter": "Common-Mode Rejection Ratio",
+     "min": 65,
+     "typ": null,
+     "max": null,
+     "unit": "dB",
+     "test_condition": "Guaranteed minimum used for comparison",
+     "page": 10,
+     "evidence": "CMRR Common-mode rejection ratio 65 min, 80 typ dB",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "noise",
+     "variant": null,
+     "parameter": "Input Voltage Noise",
+     "min": null,
+     "typ": 40,
+     "max": null,
+     "unit": "nV/√Hz",
+     "test_condition": null,
+     "page": 10,
+     "evidence": "en Input voltage noise density f = 1 kHz 40 nV/√Hz",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "t_range",
+     "variant": null,
+     "parameter": "Operating Temperature Range",
+     "min": -40,
+     "typ": null,
+     "max": 85,
+     "unit": "°C",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "LM358DR operating temperature range –40°C to +85°C",
+     "confidence": "high",
+     "evidence_match": true
+    }
+   ],
+   "stats": {
+    "extracted": 9,
+    "evidence_matched": 9,
+    "needs_review": 0,
+    "required_missing": 0
+   },
+   "missing_required": []
+  },
+  "keySpec": {
+   "key_params": [
+    {
+     "parameter": "Supply Voltage Range",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Candidate must cover the original 32 V maximum supply."
+    },
+    {
+     "parameter": "Input Offset Voltage",
+     "importance": "hard",
+     "direction": "at_most",
+     "tolerance_pct": 10,
+     "reason": "Compared on the guaranteed maximum (7 mV); typ values are not guaranteed across vendors."
+    },
+    {
+     "parameter": "Gain Bandwidth Product",
+     "importance": "secondary",
+     "direction": "at_least",
+     "tolerance_pct": 50,
+     "reason": "Typ-only parameter with wide vendor spread; only a large shortfall changes the grade."
+    },
+    {
+     "parameter": "Slew Rate",
+     "importance": "secondary",
+     "direction": "at_least",
+     "tolerance_pct": 20,
+     "reason": "Large-signal speed should stay close to the original."
+    },
+    {
+     "parameter": "Common-Mode Rejection Ratio",
+     "importance": "secondary",
+     "direction": "at_least",
+     "tolerance_pct": 10,
+     "reason": "Compared on guaranteed minimum where available."
+    }
+   ]
+  },
+  "candParams": {
+   "LM358BAIDR": {
+    "pkg": "SOIC-8",
+    "results": [
+     {
+      "parameter_key": "vcc",
+      "variant": null,
+      "parameter": "Supply Voltage Range",
+      "min": 3,
+      "typ": null,
+      "max": 36,
+      "unit": "V",
+      "test_condition": "LM358B electrical characteristics",
+      "page": 8,
+      "evidence": "VS = (V+) – (V–) = 5 V – 36 V (LM358B)",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "gbw",
+      "variant": null,
+      "parameter": "Gain Bandwidth Product",
+      "min": 1.2,
+      "typ": null,
+      "max": null,
+      "unit": "MHz",
+      "test_condition": null,
+      "page": 8,
+      "evidence": "GBW Gain bandwidth product 1.2 MHz min (LM358B)",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "sr",
+      "variant": null,
+      "parameter": "Slew Rate",
+      "min": 0.5,
+      "typ": null,
+      "max": null,
+      "unit": "V/µs",
+      "test_condition": null,
+      "page": 8,
+      "evidence": "SR Slew rate 0.5 V/µs min (LM358B)",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vos",
+      "variant": null,
+      "parameter": "Input Offset Voltage",
+      "min": null,
+      "typ": 0.3,
+      "max": 3,
+      "unit": "mV",
+      "test_condition": null,
+      "page": 8,
+      "evidence": "VOS Input offset voltage LM358B ±0.3 typ, ±3.0 max mV",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "ib",
+      "variant": null,
+      "parameter": "Input Bias Current",
+      "min": null,
+      "typ": -35,
+      "max": -50,
+      "unit": "nA",
+      "test_condition": null,
+      "page": 8,
+      "evidence": "IB Input bias current –35 typ, –50 max nA (LM358B)",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "iout",
+      "variant": null,
+      "parameter": "Output Current",
+      "min": null,
+      "typ": -20,
+      "max": -30,
+      "unit": "mA",
+      "test_condition": null,
+      "page": 8,
+      "evidence": "IO Output current (LM358B)",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "t_range",
+      "variant": null,
+      "parameter": "Operating Temperature Range",
+      "min": -40,
+      "typ": null,
+      "max": 85,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 8,
+      "evidence": "TA = –40°C to +85°C (LM358B)",
+      "confidence": "high",
+      "evidence_match": true
+     }
+    ]
+   },
+   "LM358ADR2G": {
+    "pkg": "SOIC-8",
+    "results": [
+     {
+      "parameter_key": "vcc",
+      "variant": null,
+      "parameter": "Supply Voltage Range",
+      "min": 3,
+      "typ": null,
+      "max": 32,
+      "unit": "V",
+      "test_condition": "onsemi LM358/D maximum ratings",
+      "page": 3,
+      "evidence": "Power Supply Voltages: Single Supply VCC 32 Vdc (absolute maximum)",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vos",
+      "variant": null,
+      "parameter": "Input Offset Voltage",
+      "min": null,
+      "typ": null,
+      "max": 7,
+      "unit": "mV",
+      "test_condition": "Guaranteed maximum used for cross-vendor comparison, TA = 25°C",
+      "page": 4,
+      "evidence": "Input Offset Voltage VIO: LM358 typ 2.0, max 7.0 mV",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "ib",
+      "variant": null,
+      "parameter": "Input Bias Current",
+      "min": null,
+      "typ": -45,
+      "max": -250,
+      "unit": "nA",
+      "test_condition": null,
+      "page": 4,
+      "evidence": "Input Bias Current IIB: –45 typ, –250 max nA",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "iout",
+      "variant": null,
+      "parameter": "Output Current",
+      "min": 20,
+      "typ": 40,
+      "max": null,
+      "unit": "mA",
+      "test_condition": "VID = +1.0 V, VCC = 15 V",
+      "page": 4,
+      "evidence": "Output Source Current IO+: min 20, typ 40 mA",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "cmrr",
+      "variant": null,
+      "parameter": "Common-Mode Rejection Ratio",
+      "min": 65,
+      "typ": 70,
+      "max": null,
+      "unit": "dB",
+      "test_condition": null,
+      "page": 4,
+      "evidence": "Common Mode Rejection CMR: min 65, typ 70 dB",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "t_range",
+      "variant": null,
+      "parameter": "Operating Temperature Range",
+      "min": 0,
+      "typ": null,
+      "max": 70,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 4,
+      "evidence": "LM358, LM358A, LM358E: Tlow = 0°C, Thigh = +70°C (onsemi grading)",
+      "confidence": "high",
+      "evidence_match": true
+     }
+    ]
+   },
+   "LM358S-13": {
+    "pkg": "SOIC-8",
+    "results": [
+     {
+      "parameter_key": "vcc",
+      "variant": null,
+      "parameter": "Supply Voltage Range",
+      "min": 3,
+      "typ": null,
+      "max": 32,
+      "unit": "V",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "VCC Supply voltage 32 V (absolute maximum); single supply 3 V to 32 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vos",
+      "variant": null,
+      "parameter": "Input Offset Voltage",
+      "min": null,
+      "typ": null,
+      "max": 7,
+      "unit": "mV",
+      "test_condition": "Guaranteed maximum used for cross-vendor comparison, TA = 25°C",
+      "page": 5,
+      "evidence": "VIO Input Offset Voltage: typ 2, max 7 mV",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "gbw",
+      "variant": null,
+      "parameter": "Gain Bandwidth Product",
+      "min": null,
+      "typ": 1.0,
+      "max": null,
+      "unit": "MHz",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Wide bandwidth (unity gain): 1 MHz",
+      "confidence": "high",
+      "evidence_match": true
+     }
+    ]
+   }
+  },
+  "candMeta": {
+   "LM358BAIDR": {
+    "probe": "LM358BAIDR",
+    "mpn": "LM358BAIDR",
+    "manufacturer": "",
+    "mouserPartNumber": "",
+    "description": "",
+    "availability": "",
+    "dataSheetUrl": "",
+    "productDetailUrl": "",
+    "isOriginal": false
+   },
+   "LM358ADR2G": {
+    "probe": "LM358ADR2G",
+    "mpn": "LM358ADR2G",
+    "manufacturer": "",
+    "mouserPartNumber": "",
+    "description": "",
+    "availability": "",
+    "dataSheetUrl": "",
+    "productDetailUrl": "",
+    "isOriginal": false
+   },
+   "LM358S-13": {
+    "probe": "LM358S-13",
+    "mpn": "LM358S-13",
+    "manufacturer": "Diodes Incorporated",
+    "mouserPartNumber": "621-LM358S-13",
+    "description": "Operational Amplifiers - Op Amps Low Power Dual OP AMP 100 dB",
+    "availability": "5107 In Stock",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/175/1/LM358.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Diodes-Incorporated/LM358S-13?qs=FRHfhEBFk1cUgiwjEgUNzQ%3D%3D",
+    "isOriginal": false
+   }
+  }
+ },
+ "GRM21BC71E106KE01L": {
+  "category": "cap",
+  "pkg": "0805",
+  "pages": 32,
+  "product": {
+   "input": "GRM21BC71E106KE01L",
+   "requestedMpn": "GRM21BC71E106KE01L",
+   "mouserPartNumber": "81-GRM21B71E106KE01L",
+   "manufacturerPartNumber": "GRM21BC71E106KE01L",
+   "manufacturer": "Murata Electronics",
+   "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10 uF 25 VDC 10% 0805 X7S",
+   "availability": "33 In Stock",
+   "dataSheetUrl": "https://www.mouser.com/datasheet/3/76/1/GRM21BC71E106KE01-01A.pdf",
+   "dataSheetSource": "Mouser",
+   "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Murata-Electronics/GRM21BC71E106KE01L?qs=By6Nw2ByBD2cAKYUTyNoyw%3D%3D",
+   "status": "MATCH",
+   "matchType": "exact",
+   "requiresReview": false,
+   "warning": null
+  },
+  "extracted": {
+   "results": [
+    {
+     "parameter_key": "cap",
+     "parameter": "Capacitance",
+     "min": null,
+     "typ": 10,
+     "max": null,
+     "unit": "µF",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "10 uF 25 VDC 10% 0805 X7S",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vr",
+     "parameter": "Rated Voltage",
+     "min": null,
+     "typ": 25,
+     "max": null,
+     "unit": "V",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "10 uF 25 VDC 10% 0805 X7S",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "tol",
+     "parameter": "Capacitance Tolerance",
+     "min": null,
+     "typ": 10,
+     "max": null,
+     "unit": "%",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "10 uF 25 VDC 10% 0805 X7S",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "t_range",
+     "parameter": "Operating Temperature Range",
+     "min": -55,
+     "typ": null,
+     "max": 125,
+     "unit": "°C",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "",
+     "confidence": "low",
+     "evidence_match": false
+    }
+   ],
+   "stats": {
+    "extracted": 4,
+    "evidence_matched": 3,
+    "needs_review": 1,
+    "required_missing": 0
+   },
+   "missing_required": []
+  },
+  "keySpec": {
+   "key_params": [
+    {
+     "parameter": "Capacitance",
+     "importance": "hard",
+     "direction": "equal",
+     "tolerance_pct": 5,
+     "reason": "Nominal capacitance is the part identity; a different value changes the circuit function."
+    },
+    {
+     "parameter": "Rated Voltage",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Rated voltage must cover the rail with margin; a lower rating risks dielectric breakdown."
+    },
+    {
+     "parameter": "Operating Temperature Range",
+     "importance": "secondary",
+     "direction": "at_least",
+     "tolerance_pct": 10,
+     "reason": "Set by the dielectric class (X7S/X7R 125°C, X6S 105°C, X5R 85°C); a lower class narrows the usable range and worsens capacitance drift."
+    },
+    {
+     "parameter": "Capacitance Tolerance",
+     "importance": "secondary",
+     "direction": "equal",
+     "tolerance_pct": 50,
+     "reason": "Looser tolerance widens the effective capacitance spread in filtering and timing positions."
+    }
+   ]
+  },
+  "candParams": {
+   "C2012X7S1E106K125AE": {
+    "pkg": "0805",
+    "results": [
+     {
+      "parameter_key": "cap",
+      "parameter": "Capacitance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "µF",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "0805 25VDC 10uF 10% X7S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vr",
+      "parameter": "Rated Voltage",
+      "min": null,
+      "typ": 25,
+      "max": null,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "0805 25VDC 10uF 10% X7S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "tol",
+      "parameter": "Capacitance Tolerance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "%",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "0805 25VDC 10uF 10% X7S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -55,
+      "typ": null,
+      "max": 125,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "GRM21BR61H106KE43L": {
+    "pkg": "0805",
+    "results": [
+     {
+      "parameter_key": "cap",
+      "parameter": "Capacitance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "µF",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 50 VDC 10% 0805 X5R",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vr",
+      "parameter": "Rated Voltage",
+      "min": null,
+      "typ": 50,
+      "max": null,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 50 VDC 10% 0805 X5R",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "tol",
+      "parameter": "Capacitance Tolerance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "%",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 50 VDC 10% 0805 X5R",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -55,
+      "typ": null,
+      "max": 85,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "CL21A106KAYNNNE": {
+    "pkg": "0805",
+    "results": [
+     {
+      "parameter_key": "cap",
+      "parameter": "Capacitance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "µF",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10uF+/-10% 25V X5R 0805",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vr",
+      "parameter": "Rated Voltage",
+      "min": null,
+      "typ": 25,
+      "max": null,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10uF+/-10% 25V X5R 0805",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "tol",
+      "parameter": "Capacitance Tolerance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "%",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10uF+/-10% 25V X5R 0805",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -55,
+      "typ": null,
+      "max": 85,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "GRM21BC81C106KA73L": {
+    "pkg": "0805",
+    "results": [
+     {
+      "parameter_key": "cap",
+      "parameter": "Capacitance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "µF",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 16 VDC 10% 0805 X6S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vr",
+      "parameter": "Rated Voltage",
+      "min": null,
+      "typ": 16,
+      "max": null,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 16 VDC 10% 0805 X6S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "tol",
+      "parameter": "Capacitance Tolerance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "%",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 16 VDC 10% 0805 X6S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -55,
+      "typ": null,
+      "max": 105,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   }
+  },
+  "candMeta": {
+   "C2012X7S1E106K125AE": {
+    "probe": "C2012X7S1E106K125AE",
+    "mpn": "C2012X7S1E106K125AE",
+    "manufacturer": "TDK",
+    "mouserPartNumber": "810-C2012X7S1E106125",
+    "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 0805 25VDC 10uF 10% X7S SOFT TERM",
+    "availability": "1 In Stock",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/TDK/C2012X7S1E106K125AE?qs=P1JMDcb91o5L0SBQ9NWlYQ%3D%3D",
+    "isOriginal": false
+   },
+   "GRM21BR61H106KE43L": {
+    "probe": "GRM21BR61H106KE43L",
+    "mpn": "GRM21BR61H106KE43L",
+    "manufacturer": "Murata Electronics",
+    "mouserPartNumber": "81-GRM21BR61H106KE3L",
+    "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10 uF 50 VDC 10% 0805 X5R",
+    "availability": "",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/76/1/GRM21BR61H106KE43_01A.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D",
+    "isOriginal": false
+   },
+   "CL21A106KAYNNNE": {
+    "probe": "CL21A106KAYNNNE",
+    "mpn": "CL21A106KAYNNNE",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "mouserPartNumber": "187-CL21A106KAYNNNE",
+    "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10uF+/-10% 25V X5R 2 0805",
+    "availability": "624770 On Order",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Samsung-Electro-Mechanics/CL21A106KAYNNNE?qs=yOVawPpwOwmTXAd4dJtNjA%3D%3D",
+    "isOriginal": false
+   },
+   "GRM21BC81C106KA73L": {
+    "probe": "GRM21BC81C106KA73L",
+    "mpn": "GRM21BC81C106KA73L",
+    "manufacturer": "Murata Electronics",
+    "mouserPartNumber": "81-GRM21BC81C106KA3L",
+    "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10 uF 16 VDC 10% 0805 X6S",
+    "availability": "216058 In Stock",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Murata-Electronics/GRM21BC81C106KA73L?qs=Uw8ySfEHS7L38eglBMn9og%3D%3D",
+    "isOriginal": false
+   }
+  }
+ },
+ "TLV1117LV33DCYR": {
+  "category": "ldo",
+  "pkg": "SOT-223",
+  "pages": 25,
+  "product": {
+   "input": "TLV1117LV33DCYR",
+   "requestedMpn": "TLV1117LV33DCYR",
+   "mouserPartNumber": "595-TLV1117LV33DCYR",
+   "manufacturerPartNumber": "TLV1117LV33DCYR",
+   "manufacturer": "Texas Instruments",
+   "description": "LDO Voltage Regulators 1A Pos Fix Vltg LDO Linear Reg A 595-TLV A 595-TLV1117LV33DCYT",
+   "availability": "111215 In Stock",
+   "dataSheetUrl": "https://www.ti.com/lit/ds/symlink/tlv1117lv.pdf",
+   "dataSheetSource": "Texas Instruments official fallback",
+   "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Texas-Instruments/TLV1117LV33DCYR?qs=tEz3BkPb1rwzXMb8FiWhow%3D%3D",
+   "status": "MATCH",
+   "matchType": "exact",
+   "requiresReview": false,
+   "warning": null
+  },
+  "extracted": {
+   "results": [
+    {
+     "parameter_key": "vout",
+     "parameter": "Output Voltage",
+     "min": 3.25,
+     "typ": 3.3,
+     "max": 3.35,
+     "unit": "V",
+     "test_condition": null,
+     "page": 5,
+     "evidence": "VOUT > 2 V: -1.5% to +1.5% DC output accuracy",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vin",
+     "parameter": "Input Voltage Range",
+     "min": 2.0,
+     "typ": null,
+     "max": 5.5,
+     "unit": "V",
+     "test_condition": null,
+     "page": 5,
+     "evidence": "VIN Input voltage 2 to 5.5 V",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "iout",
+     "parameter": "Output Current",
+     "min": null,
+     "typ": 1000,
+     "max": null,
+     "unit": "mA",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "TLV1117LV 1-A, Positive Fixed-Voltage, Low-Dropout Regulator",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vdrop",
+     "parameter": "Dropout Voltage",
+     "min": null,
+     "typ": 455,
+     "max": null,
+     "unit": "mV",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "Low dropout: 455 mV at 1 A for VOUT = 3.3 V",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "psrr",
+     "parameter": "Power Supply Rejection Ratio",
+     "min": null,
+     "typ": 65,
+     "max": null,
+     "unit": "dB",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "High PSRR: 65 dB at 1 kHz",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "t_range",
+     "parameter": "Operating Temperature Range",
+     "min": -40,
+     "typ": null,
+     "max": 125,
+     "unit": "°C",
+     "test_condition": null,
+     "page": 3,
+     "evidence": "",
+     "confidence": "low",
+     "evidence_match": false
+    }
+   ],
+   "stats": {
+    "extracted": 6,
+    "evidence_matched": 5,
+    "needs_review": 1,
+    "required_missing": 0
+   },
+   "missing_required": []
+  },
+  "keySpec": {
+   "key_params": [
+    {
+     "parameter": "Output Voltage",
+     "importance": "hard",
+     "direction": "equal",
+     "tolerance_pct": 2,
+     "reason": "Fixed-output LDO: the rail voltage is the part identity."
+    },
+    {
+     "parameter": "Output Current",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "The replacement must supply at least the original 1 A."
+    },
+    {
+     "parameter": "Input Voltage Range",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Input range must cover the application rail."
+    },
+    {
+     "parameter": "Dropout Voltage",
+     "importance": "secondary",
+     "direction": "at_most",
+     "tolerance_pct": 10,
+     "reason": "Compared at the same output current; lower dropout leaves more headroom."
+    },
+    {
+     "parameter": "Power Supply Rejection Ratio",
+     "importance": "secondary",
+     "direction": "at_least",
+     "tolerance_pct": 10,
+     "reason": "PSRR sets output noise on a shared rail."
+    }
+   ]
+  },
+  "candParams": {
+   "NCP1117ST33T3G": {
+    "pkg": "SOT-223",
+    "results": [
+     {
+      "parameter_key": "vout",
+      "parameter": "Output Voltage",
+      "min": 3.235,
+      "typ": 3.3,
+      "max": 3.365,
+      "unit": "V",
+      "test_condition": "Vin = 4.75 V to 10 V, Iout = 0 mA to 800 mA",
+      "page": 3,
+      "evidence": "Vout 3.235 3.3 3.365 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "iout",
+      "parameter": "Output Current",
+      "min": 0.0,
+      "typ": 1.0,
+      "max": 1.0,
+      "unit": "A",
+      "test_condition": "Vin greater than 12 V",
+      "page": 2,
+      "evidence": "The regulator output current must not exceed 1.0 A with Vin greater than 12 V.",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vin",
+      "parameter": "Input Voltage Range",
+      "min": 4.75,
+      "typ": null,
+      "max": 20.0,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Input Voltage (Note 1) Vin 20 V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vdrop",
+      "parameter": "Dropout Voltage",
+      "min": 0.95,
+      "typ": 1.01,
+      "max": 1.2,
+      "unit": "V",
+      "test_condition": "Iout = 100 mA, Iout = 500 mA, Iout = 800 mA",
+      "page": 3,
+      "evidence": "Vin−Vout − 0.95 1.01 1.07 1.10 1.15 1.20 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "iq",
+      "parameter": "Quiescent Current",
+      "min": 4.2,
+      "typ": null,
+      "max": 10.0,
+      "unit": "mA",
+      "test_condition": "Vin = 11.5 V, Vin = 11.8 V, Vin = 11.9 V, Vin = 12 V, Vin = 10 V, Vin = 10 V, Vin = 15 V, Vin = 15 V, Vin = 20 V",
+      "page": 4,
+      "evidence": "IQ − − − − − − − − − 3.6 4.2 4.3 4.5 5.2 5.5 6.0 6.0 6.0 10 10 10 10 10 10 10 10 10 mA",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "psrr",
+      "parameter": "Power Supply Rejection Ratio",
+      "min": 50.0,
+      "typ": null,
+      "max": 73.0,
+      "unit": "dB",
+      "test_condition": "Vin−Vout = 6.4 V, Iout = 500 mA, 10 Vpp 120 Hz Sinewave, fripple = 120 Hz",
+      "page": 3,
+      "evidence": "RR 67 66 66 66 64 62 62 60 57 50 73 72 70 72 70 68 68 64 61 54 − − − − − − − − − dB",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "line_reg",
+      "parameter": "Line Regulation",
+      "min": -0.04,
+      "typ": 0.1,
+      "max": null,
+      "unit": "%/V",
+      "test_condition": "Vin = 2.75 V to 16.25 V, Iout = 10 mA",
+      "page": 2,
+      "evidence": "Regline − 0.04 0.1 %",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "load_reg",
+      "parameter": "Load Regulation",
+      "min": -0.2,
+      "typ": 0.4,
+      "max": null,
+      "unit": "%",
+      "test_condition": "Iout = 10 mA to 800 mA, Vin = 4.25 V",
+      "page": 2,
+      "evidence": "Regline − 0.2 0.4 %",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": 0.0,
+      "typ": null,
+      "max": 125.0,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "Operating Ambient Temperature Range TA 0 to +125 −40 to +125 −40 to +125 °C",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "TLV1117LV33DCYT": {
+    "pkg": "SOT-223",
+    "results": [
+     {
+      "parameter_key": "vout",
+      "parameter": "Output Voltage",
+      "min": 3.25,
+      "typ": 3.3,
+      "max": 3.35,
+      "unit": "V",
+      "test_condition": null,
+      "page": 5,
+      "evidence": "VOUT > 2 V: -1.5% to +1.5% DC output accuracy",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vin",
+      "parameter": "Input Voltage Range",
+      "min": 2.0,
+      "typ": null,
+      "max": 5.5,
+      "unit": "V",
+      "test_condition": null,
+      "page": 5,
+      "evidence": "VIN Input voltage 2 to 5.5 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "iout",
+      "parameter": "Output Current",
+      "min": null,
+      "typ": 1000,
+      "max": null,
+      "unit": "mA",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "TLV1117LV 1-A, Positive Fixed-Voltage, Low-Dropout Regulator",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vdrop",
+      "parameter": "Dropout Voltage",
+      "min": null,
+      "typ": 455,
+      "max": null,
+      "unit": "mV",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Low dropout: 455 mV at 1 A for VOUT = 3.3 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "psrr",
+      "parameter": "Power Supply Rejection Ratio",
+      "min": null,
+      "typ": 65,
+      "max": null,
+      "unit": "dB",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "High PSRR: 65 dB at 1 kHz",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -40,
+      "typ": null,
+      "max": 125,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 3,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "LM1117MPX-3.3/NOPB": {
+    "pkg": "SOT-223",
+    "results": [
+     {
+      "parameter_key": "vout",
+      "variant": "LM1117-3.3",
+      "parameter": "Output Voltage",
+      "min": 3.267,
+      "typ": 3.3,
+      "max": 3.333,
+      "unit": "V",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "0°C to 125°C 2.45 2.55LM1117-3.3IOUT = 10 mA, VIN = 5 V TJ = 25°C 3.267 3.3 3.333VLM1117-3.30 ≤ IOUT ≤ 800 mA, 4.75 V ≤ VIN≤ 10 VTJ = 25°C 3.3over the junction temperature range",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "iout",
+      "variant": null,
+      "parameter": "Output Current",
+      "min": null,
+      "typ": 800.0,
+      "max": null,
+      "unit": "mA",
+      "test_condition": "null",
+      "page": 1,
+      "evidence": "Output current: 800 mA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vin",
+      "variant": null,
+      "parameter": "Input Voltage Range",
+      "min": null,
+      "typ": null,
+      "max": 15.0,
+      "unit": "V",
+      "test_condition": "null",
+      "page": 2,
+      "evidence": "Input voltage (VIN to GND) 20 V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vdrop",
+      "variant": null,
+      "parameter": "Dropout Voltage",
+      "min": 1.1,
+      "typ": null,
+      "max": 1.2,
+      "unit": "V",
+      "test_condition": "IOUT = 100 mA, TJ = 25°C",
+      "page": 6,
+      "evidence": "VIN – VOUT Dropout voltage IOUT = 100 mA TJ = 25°C 1.1",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "iq",
+      "variant": null,
+      "parameter": "Quiescent Current",
+      "min": 5.0,
+      "typ": null,
+      "max": 10.0,
+      "unit": "mA",
+      "test_condition": "VIN ≤ 15 V, TJ = 25°C",
+      "page": 6,
+      "evidence": "Quiescent current LM1117-1.8 VIN ≤ 15 V TJ = 25°C 5 10",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "psrr",
+      "variant": null,
+      "parameter": "Power Supply Rejection Ratio",
+      "min": 60.0,
+      "typ": 75.0,
+      "max": null,
+      "unit": "dB",
+      "test_condition": "fRIPPLE = 120 Hz, VIN – VOUT = 3 V, VRIPPLE = 1 VPP, TJ = 25°C",
+      "page": 6,
+      "evidence": "Ripple regulation fRIPPLE = 120 Hz, VIN – VOUT = 3 V VRIPPLE = 1 VPP TJ = 25°C 75",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "line_reg",
+      "variant": null,
+      "parameter": "Line Regulation",
+      "min": 0.035,
+      "typ": null,
+      "max": 0.2,
+      "unit": "%",
+      "test_condition": "IOUT = 10 mA, 1.5 V ≤ VIN – VOUT ≤ 13.75 V, TJ = 25°C",
+      "page": 5,
+      "evidence": "ΔVOUT Line regulation LM1117-ADJ IOUT = 10mA, 1.5V ≤ VIN-VOUT ≤ 13.75V TJ = 25°C 0.035%",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "load_reg",
+      "variant": null,
+      "parameter": "Load Regulation",
+      "min": null,
+      "typ": null,
+      "max": 0.4,
+      "unit": "%",
+      "test_condition": "VIN – VOUT = 3 V, 10 ≤ IOUT ≤ 800 mA, TJ = 25°C",
+      "page": 6,
+      "evidence": "ΔVOUT Load regulation LM1117-ADJ VIN – VOUT = 3 V, 10 ≤ IOUT ≤ 800 mA TJ = 25°C 0.2%",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "variant": null,
+      "parameter": "Operating Temperature Range",
+      "min": 0.0,
+      "typ": null,
+      "max": 125.0,
+      "unit": "°C",
+      "test_condition": "null",
+      "page": 1,
+      "evidence": "Temperature range: – LM1117: 0°C to +125°C",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "AP1117E33G-13": {
+    "pkg": "SOT-223",
+    "results": [
+     {
+      "parameter_key": "vout",
+      "variant": "AP1117-3.3",
+      "parameter": "Output Voltage",
+      "min": 3.235,
+      "typ": 3.3,
+      "max": 3.365,
+      "unit": "V",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "| Output Voltage    | AP1117-3.3   | I OUT = 10mA, T A = +25°C, 4.8V ≤ V IN ≤ 12V                    | 3.235 | 3.300 |  3.365 | V      |",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "iout",
+      "variant": null,
+      "parameter": "Output Current",
+      "min": 10.0,
+      "typ": 800.0,
+      "max": 1000.0,
+      "unit": "mA",
+      "test_condition": "TA = +25°C, (V IN - OUT ) = 1.5V",
+      "page": 2,
+      "evidence": "Dropout Voltage (V IN -V OUT ) | AP1117-ADJ/1.5/1.8 2.5/3.3/5.0 | I OUT = 800mA,  V OUT = 1% V OUT 0°C ≤ T J ≤ +125°C | - | 1.2 | 1.3 | V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vin",
+      "variant": null,
+      "parameter": "Input Voltage Range",
+      "min": -0.3,
+      "typ": null,
+      "max": 18.0,
+      "unit": "V",
+      "test_condition": "DC Supply Voltage",
+      "page": 1,
+      "evidence": "| V IN | DC Supply Voltage | -0.3 to +18 | V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vdrop",
+      "variant": null,
+      "parameter": "Dropout Voltage",
+      "min": null,
+      "typ": 1.3,
+      "max": 1.4,
+      "unit": "V",
+      "test_condition": "I OUT = 1A,  V OUT = 1% V OUT",
+      "page": 2,
+      "evidence": "Dropout Voltage (V IN -V OUT ) | AP1117-ADJ/1.5/1.8 2.5/3.3/5.0 | I OUT = 1A,  V OUT = 1% V OUT | 0°C ≤ T J ≤ +125°C | - | 1.3 | 1.4 | V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "t_range",
+      "variant": null,
+      "parameter": "Operating Temperature Range",
+      "min": 0.0,
+      "typ": null,
+      "max": 125.0,
+      "unit": "°C",
+      "test_condition": "Operating Junction Temperature Range",
+      "page": 1,
+      "evidence": "| T OP | Operating Junction Temperature Range | AP1117 | 0 | +125 | °C",
+      "confidence": "low",
+      "evidence_match": true
+     }
+    ]
+   }
+  },
+  "candMeta": {
+   "NCP1117ST33T3G": {
+    "probe": "NCP1117ST33T3G",
+    "mpn": "NCP1117ST33T3G",
+    "manufacturer": "onsemi",
+    "mouserPartNumber": "863-NCP1117ST33T3G",
+    "description": "LDO Voltage Regulators 3.3V 1A Positive",
+    "availability": "23109 In Stock",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/onsemi/NCP1117ST33T3G?qs=Gev%252BmEvV0iZb%2FE8ahUDx3w%3D%3D",
+    "isOriginal": false
+   },
+   "TLV1117LV33DCYT": {
+    "probe": "TLV1117LV33DCYT",
+    "mpn": "TLV1117LV33DCYT",
+    "manufacturer": "Texas Instruments",
+    "mouserPartNumber": "595-TLV1117LV33DCYT",
+    "description": "LDO Voltage Regulators 1A,Pos Fix Vltg LDO Linear Reg",
+    "availability": "",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Texas-Instruments/TLV1117LV33DCYT?qs=tEz3BkPb1ry8fvdWR4Nyog%3D%3D",
+    "isOriginal": false
+   },
+   "LM1117MPX-3.3/NOPB": {
+    "probe": "LM1117MPX-3.3/NOPB",
+    "mpn": "LM1117MPX-3.3/NOPB",
+    "manufacturer": "Texas Instruments",
+    "mouserPartNumber": "926-LM1117MPX3.3NOPB",
+    "description": "LDO Voltage Regulators 800MA LDO LINEAR REG A 926-LM1117MP-3.3N A 926-LM1117MP-3.3NOPB",
+    "availability": "38480 In Stock",
+    "dataSheetUrl": "https://www.ti.com/lit/ds/symlink/lm1117.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Texas-Instruments/LM1117MPX-3.3-NOPB?qs=X1J7HmVL2ZHRbBIxXi4utg%3D%3D",
+    "isOriginal": false
+   },
+   "AP1117E33G-13": {
+    "probe": "AP1117E33G-13",
+    "mpn": "AP1117E33G-13",
+    "manufacturer": "Diodes Incorporated",
+    "mouserPartNumber": "621-AP1117E33G-13",
+    "description": "LDO Voltage Regulators LDO BI 1.0A 1.3V 12V 5.0V 3.3V FIX",
+    "availability": "",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/175/1/AP1117.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Diodes-Incorporated/AP1117E33G-13?qs=EJYhozv%252BYpwtr3bFtlk23Q%3D%3D",
+    "isOriginal": false
+   }
+  }
+ },
+ "IRFZ44N": {
+  "category": "mosfet",
+  "pkg": "TO-220",
+  "pages": 9,
+  "product": {
+   "input": "IRFZ44N",
+   "requestedMpn": "IRFZ44N",
+   "mouserPartNumber": "942-IRFZ44NPBF",
+   "manufacturerPartNumber": "IRFZ44NPBF",
+   "manufacturer": "Infineon Technologies",
+   "description": "SUFFIX VARIANT — requested IRFZ44N; Mouser returned IRFZ44NPBF. Confirm packaging/order suffix. MOSFETs MOSFT 55V 49A 17.5mOhm 42nC",
+   "availability": "17370 In Stock",
+   "dataSheetUrl": "https://www.mouser.com/datasheet/3/70/2/infineon_irfz44npbf_datasheet_en.pdf",
+   "dataSheetSource": "Mouser",
+   "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Infineon-Technologies/IRFZ44NPBF?qs=9%252BKlkBgLFf24zghzPg2f9g%3D%3D",
+   "status": "NEAR_MATCH",
+   "matchType": "suffix_variant",
+   "requiresReview": true,
+   "warning": "Mouser returned a suffix variant, not an exact MPN match. Confirm packaging and ordering suffix before using this datasheet."
+  },
+  "extracted": {
+   "results": [
+    {
+     "parameter_key": "vds",
+     "parameter": "Drain–Source Voltage",
+     "min": null,
+     "typ": null,
+     "max": 55,
+     "unit": "V",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "VDSS = 55V",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vgs",
+     "parameter": "Gate–Source Voltage",
+     "min": null,
+     "typ": null,
+     "max": 20,
+     "unit": "V",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "VGS Gate-to-Source Voltage ± 20 V",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vgs_th",
+     "parameter": "Gate Threshold Voltage",
+     "min": 2.0,
+     "typ": null,
+     "max": 4.0,
+     "unit": "V",
+     "test_condition": null,
+     "page": 2,
+     "evidence": "VGS(th) Gate Threshold Voltage 2.0 ––– 4.0 V",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "id",
+     "parameter": "Continuous Drain Current",
+     "min": null,
+     "typ": null,
+     "max": 49,
+     "unit": "A",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "ID @ TC = 25°C Continuous Drain Current, VGS @ 10V 49 A",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "rds_on",
+     "parameter": "On-State Drain–Source Resistance",
+     "min": null,
+     "typ": null,
+     "max": 17.5,
+     "unit": "mΩ",
+     "test_condition": null,
+     "page": 2,
+     "evidence": "RDS(on) Static Drain-to-Source On-Resistance ––– ––– 17.5 mΩ, VGS = 10V, ID = 25A",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "qg",
+     "parameter": "Total Gate Charge",
+     "min": null,
+     "typ": null,
+     "max": 63,
+     "unit": "nC",
+     "test_condition": null,
+     "page": 2,
+     "evidence": "Qg Total Gate Charge ––– ––– 63 nC",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "ciss",
+     "parameter": "Input Capacitance",
+     "min": null,
+     "typ": 1470,
+     "max": null,
+     "unit": "pF",
+     "test_condition": null,
+     "page": 2,
+     "evidence": "Ciss Input Capacitance ––– 1470 ––– pF",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "rth_ja",
+     "parameter": "Thermal Resistance, Junction-to-Ambient",
+     "min": null,
+     "typ": null,
+     "max": 62,
+     "unit": "°C/W",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "",
+     "confidence": "low",
+     "evidence_match": false
+    },
+    {
+     "parameter_key": "t_range",
+     "parameter": "Operating Temperature Range",
+     "min": -55,
+     "typ": null,
+     "max": 175,
+     "unit": "°C",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "",
+     "confidence": "low",
+     "evidence_match": false
+    }
+   ],
+   "stats": {
+    "extracted": 9,
+    "evidence_matched": 7,
+    "needs_review": 2,
+    "required_missing": 0
+   },
+   "missing_required": []
+  },
+  "keySpec": {
+   "key_params": [
+    {
+     "parameter": "Drain–Source Voltage",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Breakdown voltage is a safety floor; a lower-voltage FET cannot take the original bus voltage."
+    },
+    {
+     "parameter": "Continuous Drain Current",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Candidate must carry at least the original continuous current in its own package."
+    },
+    {
+     "parameter": "On-State Drain–Source Resistance",
+     "importance": "hard",
+     "direction": "at_most",
+     "tolerance_pct": 10,
+     "reason": "RDS(on) sets conduction loss and heating; higher resistance is not a drop-in equal."
+    },
+    {
+     "parameter": "Gate Threshold Voltage",
+     "importance": "secondary",
+     "direction": "equal",
+     "tolerance_pct": 25,
+     "reason": "Logic-level drive compatibility; window should stay close to the original 1–2 V."
+    }
+   ]
+  },
+  "candParams": {
+   "IRF3205PBF": {
+    "pkg": "TO-220",
+    "results": [
+     {
+      "parameter_key": "vds",
+      "parameter": "Drain–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 55,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VDSS = 55V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vgs",
+      "parameter": "Gate–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 20,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VGS Gate-to-Source Voltage ± 20 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vgs_th",
+      "parameter": "Gate Threshold Voltage",
+      "min": 2.0,
+      "typ": null,
+      "max": 4.0,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VGS(th) Gate Threshold Voltage 2.0 ––– 4.0 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "id",
+      "parameter": "Continuous Drain Current",
+      "min": null,
+      "typ": null,
+      "max": 110,
+      "unit": "A",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "ID @ TC = 25°C Continuous Drain Current 110 A (silicon limited)",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "rds_on",
+      "parameter": "On-State Drain–Source Resistance",
+      "min": null,
+      "typ": null,
+      "max": 8.0,
+      "unit": "mΩ",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "RDS(on) max. 8.0 mΩ, VGS = 10V, ID = 62A",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "qg",
+      "parameter": "Total Gate Charge",
+      "min": null,
+      "typ": 146,
+      "max": null,
+      "unit": "nC",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Qg Total Gate Charge 146 nC",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "IRLZ44N": {
+    "pkg": "TO-220",
+    "results": [
+     {
+      "parameter_key": "vds",
+      "parameter": "Drain–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 55.0,
+      "unit": "V",
+      "test_condition": "V GS = 0V, I D = 250 A",
+      "page": 2,
+      "evidence": "| V (BR)DSS | Drain-to-Source Breakdown Voltage | 55 | | | V | V GS = 0V, I D = 250 A",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vgs",
+      "parameter": "Gate–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 16.0,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "| V GS | Gate-to-Source Voltage | 16 | | | V |",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vgs_th",
+      "parameter": "Gate Threshold Voltage",
+      "min": 1.0,
+      "typ": null,
+      "max": 2.0,
+      "unit": "V",
+      "test_condition": "V DS = V GS, I D = 250 A",
+      "page": 2,
+      "evidence": "| V GS(th) | Gate Threshold Voltage | 1.0 | | 2.0 | V | V DS = V GS, I D = 250 A",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "id",
+      "parameter": "Continuous Drain Current",
+      "min": null,
+      "typ": null,
+      "max": 47.0,
+      "unit": "A",
+      "test_condition": "V GS @ 10V",
+      "page": 1,
+      "evidence": "| I D @ T C = 25 C | Continuous Drain Current, V GS @ 10V | 47 | | | A |",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "rds_on",
+      "parameter": "On-State Drain–Source Resistance",
+      "min": null,
+      "typ": 22.0,
+      "max": null,
+      "unit": "mΩ",
+      "test_condition": "V GS = 10V, I D = 25A",
+      "page": 1,
+      "evidence": "R DS(on) = 0.022 Ω",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "qg",
+      "parameter": "Total Gate Charge",
+      "min": null,
+      "typ": null,
+      "max": 48.0,
+      "unit": "nC",
+      "test_condition": "I D = 25A",
+      "page": 2,
+      "evidence": "| Q g | Total Gate Charge | | | 48 | nC | I D = 25A",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "ciss",
+      "parameter": "Input Capacitance",
+      "min": null,
+      "typ": 1700.0,
+      "max": null,
+      "unit": "pF",
+      "test_condition": "V GS = 0V",
+      "page": 2,
+      "evidence": "| C iss | Input Capacitance | | 1700 | | pF | V GS = 0V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "coss",
+      "parameter": "Output Capacitance",
+      "min": null,
+      "typ": 400.0,
+      "max": null,
+      "unit": "pF",
+      "test_condition": "V DS = 25V",
+      "page": 3,
+      "evidence": "| C oss | Output Capacitance | | 400 | | pF | V DS = 25V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "crss",
+      "parameter": "Reverse Transfer Capacitance",
+      "min": null,
+      "typ": 150.0,
+      "max": null,
+      "unit": "pF",
+      "test_condition": "= 1.0MHz",
+      "page": 3,
+      "evidence": "| C rss | Reverse Transfer Capacitance | | 150 | | pF | = 1.0MHz",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "rth_ja",
+      "parameter": "Thermal Resistance",
+      "min": null,
+      "typ": null,
+      "max": 62.0,
+      "unit": "°C/W",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "| R θ JA | Junction-to-Ambient | | | 62 | |",
+      "confidence": "low",
+      "evidence_match": true
+     }
+    ]
+   },
+   "IRLB3034PBF": {
+    "pkg": "TO-220",
+    "results": [
+     {
+      "parameter_key": "vds",
+      "parameter": "Drain–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 40,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VDSS = 40V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vgs",
+      "parameter": "Gate–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 20,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VGS Gate-to-Source Voltage ± 20 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vgs_th",
+      "parameter": "Gate Threshold Voltage",
+      "min": null,
+      "typ": null,
+      "max": 2.35,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VGS(th) Gate Threshold Voltage max 2.35 V (logic level)",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "id",
+      "parameter": "Continuous Drain Current",
+      "min": null,
+      "typ": null,
+      "max": 195,
+      "unit": "A",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "ID @ TC = 25°C Continuous Drain Current 195 A (package limited)",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "rds_on",
+      "parameter": "On-State Drain–Source Resistance",
+      "min": null,
+      "typ": 1.4,
+      "max": 1.7,
+      "unit": "mΩ",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "RDS(on) typ 1.4 / max 1.7 mΩ",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   }
+  },
+  "candMeta": {
+   "IRF3205PBF": {
+    "probe": "IRF3205PBF",
+    "mpn": "IRF3205PBF",
+    "manufacturer": "Infineon Technologies",
+    "mouserPartNumber": "942-IRF3205PBF",
+    "description": "MOSFETs MOSFT 55V 98A 8mOhm 97.3nC",
+    "availability": "65704 In Stock",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/70/2/infineon_irf3205_datasheet_en.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Infineon-Technologies/IRF3205PBF?qs=2r01AXMCG3Ng8ivZ6KPoqw%3D%3D",
+    "isOriginal": false
+   },
+   "IRLZ44N": {
+    "probe": "IRLZ44N",
+    "mpn": "IRLZ44N",
+    "manufacturer": "Infineon Technologies",
+    "mouserPartNumber": "942-IRLZ44NPBF",
+    "description": "MOSFETs MOSFT 55V 47A 22mOhm 32nC LogLvlAB · TO-220",
+    "availability": "91576 In Stock",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/70/2/infineon_irlz44npbf_datasheet_en.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Infineon-Technologies/IRLZ44NPBF?qs=9%252BKlkBgLFf15OZZk%252BD0ibg%3D%3D",
+    "isOriginal": false
+   },
+   "IRLB3034PBF": {
+    "probe": "IRLB3034PBF",
+    "mpn": "IRLB3034PBF",
+    "manufacturer": "Infineon Technologies",
+    "mouserPartNumber": "942-IRLB3034PBF",
+    "description": "MOSFETs MOSFT 40V 343A 1.7mOhm 108nC",
+    "availability": "",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/70/1/infineon_irlb3034_datasheet_en.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Infineon-Technologies/IRLB3034PBF?qs=9%252BKlkBgLFf0jZeWnRhawEQ%3D%3D",
+    "isOriginal": false
+   }
+  }
+ },
+ "MCP6002-I/SN": {
+  "category": "opamp",
+  "pkg": "SOIC-8",
+  "pages": 50,
+  "product": {
+   "input": "MCP6002-I/SN",
+   "requestedMpn": "MCP6002-I/SN",
+   "mouserPartNumber": "579-MCP6002-I/SN",
+   "manufacturerPartNumber": "MCP6002-I/SN",
+   "manufacturer": "Microchip Technology",
+   "description": "Operational Amplifiers - Op Amps Dual 1.8V 1MHz",
+   "availability": "64216 In Stock",
+   "dataSheetUrl": "https://www.mouser.com/datasheet/3/282/1/MCP6001_1R_1U_2_4_1_MHz_Low_Power_Op_Amp_DS20001733L.pdf",
+   "dataSheetSource": "Mouser",
+   "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Microchip-Technology/MCP6002-I-SN?qs=cQYLKLPzRJlt69SDaZwGcA%3D%3D",
+   "status": "MATCH",
+   "matchType": "exact",
+   "requiresReview": false,
+   "warning": null
+  },
+  "extracted": {
+   "results": [
+    {
+     "parameter_key": "vcc",
+     "parameter": "Supply Voltage Range",
+     "min": 1.8,
+     "typ": null,
+     "max": 6.0,
+     "unit": "V",
+     "test_condition": null,
+     "page": 2,
+     "evidence": "Supply Voltage Range 1.8 V to 6.0 V",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vos",
+     "parameter": "Input Offset Voltage",
+     "min": null,
+     "typ": null,
+     "max": 4.5,
+     "unit": "mV",
+     "test_condition": null,
+     "page": 2,
+     "evidence": "Input Offset Voltage ±4.5 mV max (VCM = VSS)",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "gbw",
+     "parameter": "Gain Bandwidth Product",
+     "min": null,
+     "typ": 1.0,
+     "max": null,
+     "unit": "MHz",
+     "test_condition": null,
+     "page": 3,
+     "evidence": "Gain Bandwidth Product (GBWP) 1.0 MHz typ",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "sr",
+     "parameter": "Slew Rate",
+     "min": null,
+     "typ": 0.6,
+     "max": null,
+     "unit": "V/µs",
+     "test_condition": null,
+     "page": 3,
+     "evidence": "Slew Rate 0.6 V/µs typ",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "noise",
+     "parameter": "Input Voltage Noise",
+     "min": null,
+     "typ": 28,
+     "max": null,
+     "unit": "nV/√Hz",
+     "test_condition": null,
+     "page": 3,
+     "evidence": "28 nV/√Hz noise density",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "t_range",
+     "parameter": "Operating Temperature Range",
+     "min": -40,
+     "typ": null,
+     "max": 85,
+     "unit": "°C",
+     "test_condition": null,
+     "page": 2,
+     "evidence": "",
+     "confidence": "low",
+     "evidence_match": false
+    }
+   ],
+   "stats": {
+    "extracted": 6,
+    "evidence_matched": 5,
+    "needs_review": 1,
+    "required_missing": 0
+   },
+   "missing_required": []
+  },
+  "keySpec": {
+   "key_params": [
+    {
+     "parameter": "Supply Voltage Range",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 10,
+     "reason": "The replacement must run from the same rails; a 5.5 V part is acceptable on a 5 V rail."
+    },
+    {
+     "parameter": "Input Offset Voltage",
+     "importance": "hard",
+     "direction": "at_most",
+     "tolerance_pct": 10,
+     "reason": "Compared on guaranteed maximum; offset error feeds directly into the signal chain."
+    },
+    {
+     "parameter": "Gain Bandwidth Product",
+     "importance": "secondary",
+     "direction": "at_least",
+     "tolerance_pct": 20,
+     "reason": "Typical-only figure on both parts; a wide band avoids false precision."
+    },
+    {
+     "parameter": "Slew Rate",
+     "importance": "secondary",
+     "direction": "at_least",
+     "tolerance_pct": 20,
+     "reason": "Must not become the large-signal bottleneck."
+    }
+   ]
+  },
+  "candParams": {
+   "TLV9062IDR": {
+    "pkg": "SOIC-8",
+    "results": [
+     {
+      "parameter_key": "vcc",
+      "parameter": "Supply Voltage Range",
+      "min": 1.8,
+      "typ": null,
+      "max": 5.5,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Supply voltage 1.8 V to 5.5 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vos",
+      "parameter": "Input Offset Voltage",
+      "min": null,
+      "typ": null,
+      "max": 2.0,
+      "unit": "mV",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VOS Input offset voltage max ±2 mV",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "gbw",
+      "parameter": "Gain Bandwidth Product",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "MHz",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "GBP Gain bandwidth product 10 MHz",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "sr",
+      "parameter": "Slew Rate",
+      "min": null,
+      "typ": 6.5,
+      "max": null,
+      "unit": "V/µs",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "SR Slew rate 6.5 V/µs",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -40,
+      "typ": null,
+      "max": 125,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "MCP602-I/SN": {
+    "pkg": "SOIC-8",
+    "results": [
+     {
+      "parameter_key": "vcc",
+      "parameter": "Supply Voltage Range",
+      "min": 2.7,
+      "typ": null,
+      "max": 6.0,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Supply voltage 2.7 V to 6.0 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vos",
+      "parameter": "Input Offset Voltage",
+      "min": null,
+      "typ": null,
+      "max": 2.0,
+      "unit": "mV",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Input offset voltage max ±2 mV",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "gbw",
+      "parameter": "Gain Bandwidth Product",
+      "min": null,
+      "typ": 2.8,
+      "max": null,
+      "unit": "MHz",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Gain bandwidth product 2.8 MHz",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "sr",
+      "parameter": "Slew Rate",
+      "min": null,
+      "typ": 2.3,
+      "max": null,
+      "unit": "V/µs",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Slew rate 2.3 V/µs",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -40,
+      "typ": null,
+      "max": 85,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "TLV2372IDR": {
+    "pkg": "SOIC-8",
+    "results": [
+     {
+      "parameter_key": "vcc",
+      "parameter": "Supply Voltage Range",
+      "min": 2.7,
+      "typ": null,
+      "max": 16,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Recommended supply voltage up to 16 V",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vos",
+      "parameter": "Input Offset Voltage",
+      "min": null,
+      "typ": null,
+      "max": 7,
+      "unit": "mV",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "VIO Input offset voltage max 7 mV (guaranteed)",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "gbw",
+      "parameter": "Gain Bandwidth Product",
+      "min": null,
+      "typ": 3,
+      "max": null,
+      "unit": "MHz",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Wide Bandwidth: 3 MHz",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "sr",
+      "parameter": "Slew Rate",
+      "min": null,
+      "typ": 2.1,
+      "max": null,
+      "unit": "V/µs",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Slew rate 2.1 V/µs",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -40,
+      "typ": null,
+      "max": 125,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "LM358DR": {
+    "pkg": "SOIC-8",
+    "results": [
+     {
+      "parameter_key": "vcc",
+      "variant": null,
+      "parameter": "Supply Voltage Range",
+      "min": 3,
+      "typ": null,
+      "max": 32,
+      "unit": "V",
+      "test_condition": "Electrical characteristics tested VS = 5 V to 30 V",
+      "page": 10,
+      "evidence": "Single supply operation 3 V to 32 V; absolute maximum VCC = 32 V",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "gbw",
+      "variant": null,
+      "parameter": "Gain Bandwidth Product",
+      "min": null,
+      "typ": 0.7,
+      "max": null,
+      "unit": "MHz",
+      "test_condition": null,
+      "page": 10,
+      "evidence": "GBW Gain bandwidth product 0.7 MHz",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "sr",
+      "variant": null,
+      "parameter": "Slew Rate",
+      "min": null,
+      "typ": 0.3,
+      "max": null,
+      "unit": "V/µs",
+      "test_condition": null,
+      "page": 10,
+      "evidence": "SR Slew rate G = +1 0.3 V/µs",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vos",
+      "variant": null,
+      "parameter": "Input Offset Voltage",
+      "min": null,
+      "typ": null,
+      "max": 7,
+      "unit": "mV",
+      "test_condition": "Guaranteed maximum used for cross-vendor comparison, TA = 25°C",
+      "page": 10,
+      "evidence": "VOS Input offset voltage LM358 3 typ, 7 max mV",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "ib",
+      "variant": null,
+      "parameter": "Input Bias Current",
+      "min": null,
+      "typ": -20,
+      "max": -250,
+      "unit": "nA",
+      "test_condition": null,
+      "page": 10,
+      "evidence": "IB Input bias current LM358 –20 typ, –250 max nA",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "iout",
+      "variant": null,
+      "parameter": "Output Current",
+      "min": null,
+      "typ": -20,
+      "max": -30,
+      "unit": "mA",
+      "test_condition": "VS = 15 V, VO = 0 V",
+      "page": 10,
+      "evidence": "IO Output current, source –20 typ, –30 max mA",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "cmrr",
+      "variant": null,
+      "parameter": "Common-Mode Rejection Ratio",
+      "min": 65,
+      "typ": null,
+      "max": null,
+      "unit": "dB",
+      "test_condition": "Guaranteed minimum used for comparison",
+      "page": 10,
+      "evidence": "CMRR Common-mode rejection ratio 65 min, 80 typ dB",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "noise",
+      "variant": null,
+      "parameter": "Input Voltage Noise",
+      "min": null,
+      "typ": 40,
+      "max": null,
+      "unit": "nV/√Hz",
+      "test_condition": null,
+      "page": 10,
+      "evidence": "en Input voltage noise density f = 1 kHz 40 nV/√Hz",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "t_range",
+      "variant": null,
+      "parameter": "Operating Temperature Range",
+      "min": -40,
+      "typ": null,
+      "max": 85,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "LM358DR operating temperature range –40°C to +85°C",
+      "confidence": "high",
+      "evidence_match": true
+     }
+    ]
+   }
+  },
+  "candMeta": {
+   "TLV9062IDR": {
+    "probe": "TLV9062IDR",
+    "mpn": "TLV9062IDR",
+    "manufacturer": "Texas Instruments",
+    "mouserPartNumber": "595-TLV9062IDR",
+    "description": "Operational Amplifiers - Op Amps Dual 5.5-V 10-MHz op erational amplifie",
+    "availability": "383 In Stock",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Texas-Instruments/TLV9062IDR?qs=u4fy%2FsgLU9PUtszsvUsi6w%3D%3D",
+    "isOriginal": false
+   },
+   "MCP602-I/SN": {
+    "probe": "MCP602-I/SN",
+    "mpn": "MCP602-I/SN",
+    "manufacturer": "Microchip Technology",
+    "mouserPartNumber": "579-MCP602ISN",
+    "description": "Operational Amplifiers - Op Amps Dual 2.7V",
+    "availability": "48596 In Stock",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/282/1/MCP601_1R_2_3_4_2.7V_to_6.0V_Single_Supply_CMOS_Op_Amps_DS20001314.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Microchip-Technology/MCP602-I-SN?qs=joO5ESK7Q6SA2lYGKp5h8Q%3D%3D",
+    "isOriginal": false
+   },
+   "TLV2372IDR": {
+    "probe": "TLV2372IDR",
+    "mpn": "TLV2372IDR",
+    "manufacturer": "Texas Instruments",
+    "mouserPartNumber": "595-TLV2372IDR",
+    "description": "Operational Amplifiers - Op Amps Dual 3MHz R-R Op Amp A 595-TLV2372ID A 5 A 595-TLV2372ID",
+    "availability": "",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Texas-Instruments/TLV2372IDR?qs=WzgTT80quPHbp6isMOHsKA%3D%3D",
+    "isOriginal": false
+   },
+   "LM358DR": {
+    "probe": "LM358DR",
+    "mpn": "LM358DR",
+    "manufacturer": "Texas Instruments",
+    "mouserPartNumber": "595-LM358DR",
+    "description": "Operational Amplifiers - Op Amps Dual Op Amp",
+    "availability": "42440 In Stock",
+    "dataSheetUrl": "https://www.ti.com/lit/ds/symlink/lm358.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Texas-Instruments/LM358DR?qs=Zu35EjizYSSY6pJ37yjmHA%3D%3D",
+    "isOriginal": false
+   }
+  }
+ },
+ "GRM21BR61E106MA73L": {
+  "category": "cap",
+  "pkg": "0805",
+  "pages": 32,
+  "product": {
+   "input": "GRM21BR61E106MA73L",
+   "requestedMpn": "GRM21BR61E106MA73L",
+   "mouserPartNumber": "81-GRM21BR61E106MA3L",
+   "manufacturerPartNumber": "GRM21BR61E106MA73L",
+   "manufacturer": "Murata Electronics",
+   "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10 uF 25 VDC 20% 0805 X5R",
+   "availability": "6545 In Stock",
+   "dataSheetUrl": "https://www.mouser.com/datasheet/3/76/2/GRM21BR61E106MA73_01A.pdf",
+   "dataSheetSource": "Mouser",
+   "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Murata-Electronics/GRM21BR61E106MA73L?qs=2W5sgKM%2F371odLMyCilkag%3D%3D",
+   "status": "MATCH",
+   "matchType": "exact",
+   "requiresReview": false,
+   "warning": null
+  },
+  "extracted": {
+   "results": [
+    {
+     "parameter_key": "cap",
+     "parameter": "Capacitance",
+     "min": null,
+     "typ": 10,
+     "max": null,
+     "unit": "µF",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "10 uF 25 VDC 20% 0805 X5R",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "vr",
+     "parameter": "Rated Voltage",
+     "min": null,
+     "typ": 25,
+     "max": null,
+     "unit": "V",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "10 uF 25 VDC 20% 0805 X5R",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "tol",
+     "parameter": "Capacitance Tolerance",
+     "min": null,
+     "typ": 20,
+     "max": null,
+     "unit": "%",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "10 uF 25 VDC 20% 0805 X5R",
+     "confidence": "high",
+     "evidence_match": true
+    },
+    {
+     "parameter_key": "t_range",
+     "parameter": "Operating Temperature Range",
+     "min": -55,
+     "typ": null,
+     "max": 85,
+     "unit": "°C",
+     "test_condition": null,
+     "page": 1,
+     "evidence": "",
+     "confidence": "low",
+     "evidence_match": false
+    }
+   ],
+   "stats": {
+    "extracted": 4,
+    "evidence_matched": 3,
+    "needs_review": 1,
+    "required_missing": 0
+   },
+   "missing_required": []
+  },
+  "keySpec": {
+   "key_params": [
+    {
+     "parameter": "Capacitance",
+     "importance": "hard",
+     "direction": "equal",
+     "tolerance_pct": 5,
+     "reason": "Nominal capacitance is the part identity; a different value changes the circuit function."
+    },
+    {
+     "parameter": "Rated Voltage",
+     "importance": "hard",
+     "direction": "at_least",
+     "tolerance_pct": 5,
+     "reason": "Rated voltage must cover the rail with margin; a lower rating risks dielectric breakdown."
+    },
+    {
+     "parameter": "Operating Temperature Range",
+     "importance": "secondary",
+     "direction": "at_least",
+     "tolerance_pct": 10,
+     "reason": "Set by the dielectric class (X7S/X7R 125°C, X6S 105°C, X5R 85°C); a lower class narrows the usable range and worsens capacitance drift."
+    },
+    {
+     "parameter": "Capacitance Tolerance",
+     "importance": "secondary",
+     "direction": "equal",
+     "tolerance_pct": 50,
+     "reason": "Looser tolerance widens the effective capacitance spread in filtering and timing positions."
+    }
+   ]
+  },
+  "candParams": {
+   "GRM21BC71E106KE01L": {
+    "pkg": "0805",
+    "results": [
+     {
+      "parameter_key": "cap",
+      "parameter": "Capacitance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "µF",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 25 VDC 10% 0805 X7S",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "vr",
+      "parameter": "Rated Voltage",
+      "min": null,
+      "typ": 25,
+      "max": null,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 25 VDC 10% 0805 X7S",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "tol",
+      "parameter": "Capacitance Tolerance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "%",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 25 VDC 10% 0805 X7S",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -55,
+      "typ": null,
+      "max": 125,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "C2012X7S1E106K125AE": {
+    "pkg": "0805",
+    "results": [
+     {
+      "parameter_key": "cap",
+      "parameter": "Capacitance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "µF",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "0805 25VDC 10uF 10% X7S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vr",
+      "parameter": "Rated Voltage",
+      "min": null,
+      "typ": 25,
+      "max": null,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "0805 25VDC 10uF 10% X7S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "tol",
+      "parameter": "Capacitance Tolerance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "%",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "0805 25VDC 10uF 10% X7S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -55,
+      "typ": null,
+      "max": 125,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "CL21A106KAYNNNE": {
+    "pkg": "0805",
+    "results": [
+     {
+      "parameter_key": "cap",
+      "parameter": "Capacitance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "µF",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10uF+/-10% 25V X5R 0805",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vr",
+      "parameter": "Rated Voltage",
+      "min": null,
+      "typ": 25,
+      "max": null,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10uF+/-10% 25V X5R 0805",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "tol",
+      "parameter": "Capacitance Tolerance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "%",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10uF+/-10% 25V X5R 0805",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -55,
+      "typ": null,
+      "max": 85,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   },
+   "GRM21BC81C106KA73L": {
+    "pkg": "0805",
+    "results": [
+     {
+      "parameter_key": "cap",
+      "parameter": "Capacitance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "µF",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 16 VDC 10% 0805 X6S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "vr",
+      "parameter": "Rated Voltage",
+      "min": null,
+      "typ": 16,
+      "max": null,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 16 VDC 10% 0805 X6S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "tol",
+      "parameter": "Capacitance Tolerance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "%",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "10 uF 16 VDC 10% 0805 X6S",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     {
+      "parameter_key": "t_range",
+      "parameter": "Operating Temperature Range",
+      "min": -55,
+      "typ": null,
+      "max": 105,
+      "unit": "°C",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "",
+      "confidence": "low",
+      "evidence_match": false
+     }
+    ]
+   }
+  },
+  "candMeta": {
+   "GRM21BC71E106KE01L": {
+    "probe": "GRM21BC71E106KE01L",
+    "mpn": "GRM21BC71E106KE01L",
+    "manufacturer": "Murata Electronics",
+    "mouserPartNumber": "81-GRM21B71E106KE01L",
+    "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10 uF 25 VDC 10% 0805 X7S",
+    "availability": "33 In Stock",
+    "dataSheetUrl": "https://www.mouser.com/datasheet/3/76/1/GRM21BC71E106KE01-01A.pdf",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Murata-Electronics/GRM21BC71E106KE01L?qs=By6Nw2ByBD2cAKYUTyNoyw%3D%3D",
+    "isOriginal": false
+   },
+   "C2012X7S1E106K125AE": {
+    "probe": "C2012X7S1E106K125AE",
+    "mpn": "C2012X7S1E106K125AE",
+    "manufacturer": "TDK",
+    "mouserPartNumber": "810-C2012X7S1E106125",
+    "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 0805 25VDC 10uF 10% X7S SOFT TERM",
+    "availability": "1 In Stock",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/TDK/C2012X7S1E106K125AE?qs=P1JMDcb91o5L0SBQ9NWlYQ%3D%3D",
+    "isOriginal": false
+   },
+   "CL21A106KAYNNNE": {
+    "probe": "CL21A106KAYNNNE",
+    "mpn": "CL21A106KAYNNNE",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "mouserPartNumber": "187-CL21A106KAYNNNE",
+    "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10uF+/-10% 25V X5R 2 0805",
+    "availability": "624770 On Order",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Samsung-Electro-Mechanics/CL21A106KAYNNNE?qs=yOVawPpwOwmTXAd4dJtNjA%3D%3D",
+    "isOriginal": false
+   },
+   "GRM21BC81C106KA73L": {
+    "probe": "GRM21BC81C106KA73L",
+    "mpn": "GRM21BC81C106KA73L",
+    "manufacturer": "Murata Electronics",
+    "mouserPartNumber": "81-GRM21BC81C106KA3L",
+    "description": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10 uF 16 VDC 10% 0805 X6S",
+    "availability": "216058 In Stock",
+    "dataSheetUrl": "",
+    "productDetailUrl": "https://www.mouser.sg/en/ProductDetail/Murata-Electronics/GRM21BC81C106KA73L?qs=Uw8ySfEHS7L38eglBMn9og%3D%3D",
+    "isOriginal": false
+   }
+  }
+ }
+}

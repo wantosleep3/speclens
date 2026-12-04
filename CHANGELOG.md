@@ -1,0 +1,86 @@
+# Changelog
+
+All notable changes to SpecLens are documented here.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2026-12-05
+
+First version backed up to GitHub. This is the exact source of the live,
+end-to-end-tested deployment.
+
+### Added
+
+- Six new categories, 8 → 14 total: crystals & oscillators, LEDs,
+  TVS / ESD protection, ferrite beads, fuses, thermistors — field tables,
+  category auto-detection, key-parameter floors, and recall gates for each.
+- MPN-decoded recall gates: EIA 3-digit code decoding (impedance,
+  resistance) for categories whose distributor descriptions carry no values;
+  description-parsed gates for TVS working voltage, fuse current rating,
+  LED dominant wavelength, and crystal frequency.
+- Family-root fallbacks for letter-only prefixes (e.g. `LTST-…`) and
+  numeric series (e.g. Littelfuse `0466…`).
+
+### Verified
+
+- One MPN self-tested per category (lookup → extraction → recall):
+  required parameters missing = 0 in all 12 datasheet-backed categories,
+  headline values correct (e.g. 2N3904 VCEO 40 V / IC 0.2 A, BLM18AG601
+  600 Ω, ABM3 16 MHz). Demo regression: 8 preset parts, 29/29 grades.
+
+### Known issues
+
+- Thermistor B-value can return an empty row (value not filled by the model).
+- Crystal temperature range may come from a series-wide datasheet row.
+- Datasheet URLs containing `#` fail through the PDF proxy (upstream 403).
+
+## [0.3.0] - 2026-12-05
+
+### Added
+
+- Four new categories (4 → 8): diodes, BJTs, resistors, inductors.
+- Universal candidate recall for all categories (family-root keyword search
+  with per-category gates), replacing probe lists that only covered demo parts.
+- PDF fallback: when distributor attribute data is unusable, the parameters
+  step falls back to full datasheet parsing — for the original part and for
+  candidate verification.
+
+### Fixed
+
+- Malformed model JSON intermittently folding extraction results into a
+  single garbage row: extraction now parses the model's raw text itself
+  (strict parse, then a regex salvage pass) instead of trusting the
+  gateway's tolerant `json_object` parsing.
+- Category field table for capacitors was unreachable due to a missing
+  closing brace in the op-amp entry; live capacitor extraction had silently
+  never worked (the demo path masked it).
+
+## [0.2.0] - 2026-12-03
+
+### Added
+
+- Preset demo mode: selectable parts with real, hand-verified datasheet
+  parameters and pre-authored acceptance ranges; candidates are still real
+  Mouser parts, graded live.
+- AI-generated key-parameter specs with server-side validation and
+  deterministic per-category floors.
+- Deterministic grading engine (same / upgraded / similar / rejected) with
+  package-match capping.
+
+### Changed
+
+- Repositioned from "datasheet parser" to a full-chain Component
+  Replacement Copilot: MPN → extraction → key parameters → graded
+  replacements → customer-ready reply.
+
+## [0.1.0] - 2026-12-02
+
+### Added
+
+- Datasheet intelligence pipeline: Mouser identity match → PDF fetch
+  (host allowlist) → Workers AI toMarkdown → community Docling →
+  browser PDF.js, with a garble quality gate between stages.
+- Parameter extraction with page-level evidence for MOSFET, LDO,
+  op-amp and MLCC field tables.
+- Legacy-PDF support (fonts without ToUnicode maps) via Docling with
+  codepoint decoding.
