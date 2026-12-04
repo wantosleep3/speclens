@@ -1,0 +1,844 @@
+{
+ "run_date": "2026-12-05",
+ "endpoint": "https://datasheet-intelligence.buwygfimb.workers.dev/api/extract",
+ "golden_version": "1.0.0",
+ "scorer": "run_eval.py (unit-alias fix applied; verdicts recomputed offline from stored raw extraction output)",
+ "totals": {
+  "fields": 32,
+  "correct": 28,
+  "close": 0,
+  "wrong": 2,
+  "missing": 2,
+  "accuracy": 0.875,
+  "recall": 0.9375
+ },
+ "parts": [
+  {
+   "mpn": "IRF540NPBF",
+   "category": "mosfet",
+   "fields": {
+    "id": {
+     "golden": {
+      "max": 33,
+      "unit": "A",
+      "verified": "ID @ TC=25C: 33 A"
+     },
+     "extracted": {
+      "parameter_key": "id",
+      "variant": null,
+      "parameter": "Continuous Drain Current",
+      "min": null,
+      "typ": null,
+      "max": 33,
+      "unit": "A",
+      "test_condition": "VGS @ 10V, TC = 25°C",
+      "page": 1,
+      "evidence": "ID @ TC = 25°C         Continuous Drain Current, VGS @ 10V                                       33",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "rds_on": {
+     "golden": {
+      "max": 44,
+      "unit": "mΩ",
+      "verified": "RDS(on) max. 44 mOhm"
+     },
+     "extracted": {
+      "parameter_key": "rds_on",
+      "variant": null,
+      "parameter": "On-State Drain–Source Resistance",
+      "min": null,
+      "typ": null,
+      "max": 44,
+      "unit": "mΩ",
+      "test_condition": "VGS = 10V, ID = 16A",
+      "page": 1,
+      "evidence": "RDS(on) max.               44m",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vds": {
+     "golden": {
+      "max": 100,
+      "unit": "V",
+      "verified": "V(BR)DSS table: 100 V"
+     },
+     "extracted": {
+      "parameter_key": "vds",
+      "variant": null,
+      "parameter": "Drain–Source Voltage",
+      "min": null,
+      "typ": null,
+      "max": 100,
+      "unit": "V",
+      "test_condition": "VGS = 0V, ID = 250µA",
+      "page": 2,
+      "evidence": "V(BR)DSS      Drain-to-Source Breakdown Voltage                   100       –––        –––      V VGS = 0V, ID = 250µA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vgs_th": {
+     "golden": {
+      "max": 4.0,
+      "min": 2.0,
+      "unit": "V",
+      "verified": "VGS(th) 2.0 - 4.0 V"
+     },
+     "extracted": {
+      "parameter_key": "vgs_th",
+      "variant": null,
+      "parameter": "Gate Threshold Voltage",
+      "min": 2,
+      "typ": null,
+      "max": 4,
+      "unit": "V",
+      "test_condition": "VDS = VGS, ID = 250µA",
+      "page": 2,
+      "evidence": "VGS(th)       Gate Threshold Voltage                              2.0       –––        4.0      V VDS = VGS, ID = 250µA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "IRLZ44NPBF",
+   "category": "mosfet",
+   "fields": {
+    "id": {
+     "golden": {
+      "max": 47,
+      "unit": "A",
+      "verified": "ID @ TC=25C: 47 A"
+     },
+     "extracted": {
+      "parameter_key": "id",
+      "variant": null,
+      "parameter": "Continuous Drain Current",
+      "min": null,
+      "typ": null,
+      "max": 47,
+      "unit": "A",
+      "test_condition": "VGS @ 10V, TC = 25°C",
+      "page": 1,
+      "evidence": "ID @ TC = 25°C      Continuous Drain Current, VGS @ 10V                                       47",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "rds_on": {
+     "golden": {
+      "max": 22,
+      "unit": "mΩ",
+      "verified": "RDS(on) max. 0.022 ohm"
+     },
+     "extracted": {
+      "parameter_key": "rds_on",
+      "variant": null,
+      "parameter": "On-State Drain–Source Resistance",
+      "min": null,
+      "typ": null,
+      "max": 0.022,
+      "unit": "Ω",
+      "test_condition": "VGS = 10V, ID = 25A",
+      "page": 1,
+      "evidence": "RDS(on) max.           0.022Ω",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vds": {
+     "golden": {
+      "max": 55,
+      "unit": "V",
+      "verified": "V(BR)DSS 55 V"
+     },
+     "extracted": {
+      "parameter_key": "vds",
+      "variant": null,
+      "parameter": "Drain–Source Voltage",
+      "min": 55,
+      "typ": null,
+      "max": null,
+      "unit": "V",
+      "test_condition": "VGS = 0V, ID = 250µA",
+      "page": 2,
+      "evidence": "V(BR)DSS      Drain-to-Source Breakdown Voltage                   55      –––        –––    V VGS = 0V, ID = 250µA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vgs_th": {
+     "golden": {
+      "max": 2.0,
+      "min": 1.0,
+      "unit": "V",
+      "verified": "Datasheet gate threshold 1.0 - 2.0 V (Docling-verified extraction, 2026-12-02)"
+     },
+     "extracted": {
+      "parameter_key": "vgs_th",
+      "variant": null,
+      "parameter": "Gate Threshold Voltage",
+      "min": 1,
+      "typ": null,
+      "max": 2,
+      "unit": "V",
+      "test_condition": "VDS = VGS, ID = 250µA",
+      "page": 2,
+      "evidence": "VGS(th)           Gate Threshold Voltage                         1.0      –––        2.0    V VDS = VGS, ID = 250µA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "LD1117S33CTR",
+   "category": "ldo",
+   "fields": {
+    "iout": {
+     "golden": {
+      "max": 0.8,
+      "unit": "A",
+      "verified": "Output current up to 800 mA"
+     },
+     "extracted": {
+      "parameter_key": "iout",
+      "variant": null,
+      "parameter": "Output Current",
+      "min": 800,
+      "typ": 950,
+      "max": 1300,
+      "unit": "mA",
+      "test_condition": "Vin = 8.3 V, TJ = 25 °C",
+      "page": 12,
+      "evidence": "Table 6. Electrical characteristics of LD1117#33",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "wrong",
+     "rel_err": 0.18750000000000003
+    },
+    "vin": {
+     "golden": {
+      "max": 15,
+      "unit": "V",
+      "verified": "VIN DC input voltage max 15 V"
+     },
+     "extracted": {
+      "parameter_key": "vin",
+      "variant": null,
+      "parameter": "Input Voltage Range",
+      "min": null,
+      "typ": null,
+      "max": 15,
+      "unit": "V",
+      "test_condition": "IO = 100 mA",
+      "page": 12,
+      "evidence": "Table 6. Electrical characteristics of LD1117#33",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vout": {
+     "golden": {
+      "typ": 3.3,
+      "unit": "V",
+      "verified": "Fixed 3.3 V version"
+     },
+     "extracted": {
+      "parameter_key": "vout",
+      "variant": null,
+      "parameter": "Output Voltage",
+      "min": 3.235,
+      "typ": 3.3,
+      "max": 3.365,
+      "unit": "V",
+      "test_condition": "IO = 0 to 800 mA, Vin = 4.75 to 10 V",
+      "page": 12,
+      "evidence": "Table 6. Electrical characteristics of LD1117#33",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "LM1117MPX-3.3/NOPB",
+   "category": "ldo",
+   "fields": {
+    "iout": {
+     "golden": {
+      "max": 0.8,
+      "unit": "A",
+      "verified": "Output current 800 mA"
+     },
+     "extracted": {
+      "parameter_key": "iout",
+      "variant": null,
+      "parameter": "Output Current",
+      "min": null,
+      "typ": null,
+      "max": 800,
+      "unit": "mA",
+      "test_condition": "VIN - VOUT = 5 V, TJ = 25°C",
+      "page": 6,
+      "evidence": "ILIMIT VIN – VOUT = 5 V, TJ = 25°C 800 1200 1500 mA",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vin": {
+     "golden": {
+      "max": 15,
+      "unit": "V",
+      "verified": "Absolute maximum input 15 V"
+     },
+     "extracted": {
+      "parameter_key": "vin",
+      "variant": null,
+      "parameter": "Input Voltage Range",
+      "min": null,
+      "typ": null,
+      "max": 15,
+      "unit": "V",
+      "test_condition": null,
+      "page": 4,
+      "evidence": "Input voltage (VIN to GND) 15 V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vout": {
+     "golden": {
+      "typ": 3.3,
+      "unit": "V",
+      "verified": "3.3 V fixed version electrical table"
+     },
+     "extracted": {
+      "parameter_key": "vout",
+      "variant": null,
+      "parameter": "Output Voltage",
+      "min": 3.235,
+      "typ": 3.3,
+      "max": 3.365,
+      "unit": "V",
+      "test_condition": "0 ≤ IOUT ≤ 800 mA, 4.75 V ≤ VIN ≤ 10 V, TJ = 25°C, over the junction temperature range 0°C to 125°C",
+      "page": 5,
+      "evidence": "VOUT LM1117-3.3 TJ = 25°C 3.3 V 0 ≤ IOUT ≤ 800 mA, 4.75 V ≤ VIN ≤ 10 V over the junction temperature range 3.235 3.365",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "AD8606ARMZ",
+   "category": "opamp",
+   "fields": {
+    "vcc": {
+     "golden": {
+      "max": 5.5,
+      "min": 2.7,
+      "unit": "V",
+      "verified": "Single-supply operation: 2.7 V to 5.5 V"
+     },
+     "extracted": {
+      "parameter_key": "vcc",
+      "variant": null,
+      "parameter": "Supply Voltage Range",
+      "min": 2.7,
+      "typ": null,
+      "max": 5.5,
+      "unit": "V",
+      "test_condition": "Single-supply operation",
+      "page": 1,
+      "evidence": "Single-supply operation: 2.7 V to 5.5 V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vos": {
+     "golden": {
+      "max": 0.065,
+      "unit": "mV",
+      "verified": "Offset voltage max 65 uV (AD8606, VS=3.5 V table)"
+     },
+     "extracted": {
+      "parameter_key": "vos",
+      "variant": null,
+      "parameter": "Input Offset Voltage",
+      "min": 20,
+      "typ": 65,
+      "max": 300,
+      "unit": "µV",
+      "test_condition": "VS = 5 V, VCM = 0 V to 5 V",
+      "page": 4,
+      "evidence": "Offset Voltage                                  VOS\n    AD8605/AD8606 (Except WLCSP)                                 VS = 3.5 V, VCM = 3 V                      20     65    µV",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 2.1350442781253008e-16
+    }
+   }
+  },
+  {
+   "mpn": "1N4148W-7-F",
+   "category": "diode",
+   "fields": {
+    "if": {
+     "golden": {
+      "max": 0.3,
+      "unit": "A",
+      "verified": "Forward Continuous Current IFM 300 mA"
+     },
+     "extracted": {
+      "parameter_key": "if",
+      "variant": null,
+      "parameter": "Forward Current",
+      "min": null,
+      "typ": null,
+      "max": 0.3,
+      "unit": "A",
+      "test_condition": "@ TA = +25°C",
+      "page": 2,
+      "evidence": "Forward Continuous Current IFM 300 mA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vr": {
+     "golden": {
+      "max": 100,
+      "unit": "V",
+      "verified": "VRWM 100 V"
+     },
+     "extracted": {
+      "parameter_key": "vr",
+      "variant": null,
+      "parameter": "Reverse Voltage",
+      "min": null,
+      "typ": null,
+      "max": 100,
+      "unit": "V",
+      "test_condition": "@ TA = +25°C",
+      "page": 2,
+      "evidence": "Working Peak Reverse Voltage VRWM 100 V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "2N3904",
+   "category": "bjt",
+   "fields": {
+    "ic": {
+     "golden": {
+      "max": 0.2,
+      "unit": "A",
+      "verified": "ICM 0.2 A"
+     },
+     "extracted": {
+      "parameter_key": "ic",
+      "variant": null,
+      "parameter": "Collector Current",
+      "min": null,
+      "typ": null,
+      "max": 200,
+      "unit": "mA",
+      "test_condition": "Continuous",
+      "page": 2,
+      "evidence": "Collector Current Continuous             IC                         200                                   mA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vceo": {
+     "golden": {
+      "max": 40,
+      "unit": "V",
+      "verified": "Collector Emitter Voltage VCEO 40 V"
+     },
+     "extracted": {
+      "parameter_key": "vceo",
+      "variant": null,
+      "parameter": "Collector–Emitter Voltage",
+      "min": null,
+      "typ": null,
+      "max": 40,
+      "unit": "V",
+      "test_condition": "IC=1mA, IB=0",
+      "page": 2,
+      "evidence": "Collector Emitter Voltage               VCEO                         40                                    V",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "SRN3015-100M",
+   "category": "inductor",
+   "fields": {
+    "idc": {
+     "golden": {
+      "max": 1.0,
+      "unit": "A",
+      "verified": "Same row: Irms 1.00 A (Isat 0.88 A tracked separately in the datasheet)"
+     },
+     "extracted": {
+      "parameter_key": "idc",
+      "variant": null,
+      "parameter": "Rated Current",
+      "min": null,
+      "typ": 1,
+      "max": null,
+      "unit": "A",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "SRN3015-100M                               ...                1.00            0.88",
+      "confidence": "high",
+      "evidence_match": false
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "ind": {
+     "golden": {
+      "typ": 10,
+      "unit": "µH",
+      "verified": "SRN3015-100M row: L = 10 uH"
+     },
+     "extracted": {
+      "parameter_key": "ind",
+      "variant": null,
+      "parameter": "Inductance",
+      "min": 10,
+      "typ": 10,
+      "max": 10,
+      "unit": "µH",
+      "test_condition": "@ 0.1 V / 1 MHz",
+      "page": 1,
+      "evidence": "SRN3015-100M                               10             ± 20",
+      "confidence": "high",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "RC0603FR-0710KL",
+   "category": "resistor",
+   "fields": {
+    "power": {
+     "golden": {
+      "typ": 0.1,
+      "unit": "W",
+      "verified": "RC0603 rated power 1/10 W"
+     },
+     "extracted": {
+      "parameter_key": "power",
+      "variant": null,
+      "parameter": "Power Rating",
+      "min": null,
+      "typ": null,
+      "max": null,
+      "unit": "W",
+      "test_condition": null,
+      "page": 5,
+      "evidence": "1/10 W",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "missing",
+     "rel_err": null
+    },
+    "res": {
+     "golden": {
+      "typ": 10000,
+      "unit": "Ω",
+      "verified": "Ordering code 10K (decoded from Fig. ordering information)"
+     },
+     "extracted": {
+      "parameter_key": "res",
+      "variant": null,
+      "parameter": "Resistance",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "Ω",
+      "test_condition": null,
+      "page": 5,
+      "evidence": "1Ω∞1MΩ",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     "verdict": "wrong",
+     "rel_err": 0.999
+    }
+   },
+   "note": "First run errored (connection closed by the endpoint); values are from a single retry run."
+  },
+  {
+   "mpn": "ABM3-16.000MHZ-D2Y-T",
+   "category": "crystal",
+   "fields": {
+    "cl": {
+     "golden": {
+      "typ": 18,
+      "unit": "pF",
+      "verified": "Ordering code load capacitance 18 pF"
+     },
+     "extracted": {
+      "parameter_key": "cl",
+      "variant": null,
+      "parameter": "Load Capacitance",
+      "min": null,
+      "typ": 18,
+      "max": null,
+      "unit": "pF",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Load capacitance (CL)",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "freq": {
+     "golden": {
+      "typ": 16,
+      "unit": "MHz",
+      "verified": "MPN ordering frequency 16.000 MHz"
+     },
+     "extracted": {
+      "parameter_key": "freq",
+      "variant": null,
+      "parameter": "Frequency",
+      "min": null,
+      "typ": 16,
+      "max": null,
+      "unit": "MHz",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "Frequency Range",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "LTST-C190KGKT",
+   "category": "led",
+   "fields": {
+    "if": {
+     "golden": {
+      "max": 0.03,
+      "unit": "A",
+      "verified": "DC Forward Current max 30 mA"
+     },
+     "extracted": {
+      "parameter_key": "if",
+      "variant": null,
+      "parameter": "Forward Current",
+      "min": null,
+      "typ": null,
+      "max": 30,
+      "unit": "mA",
+      "test_condition": "DC",
+      "page": 3,
+      "evidence": "DC Forward Current 30 mA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vf": {
+     "golden": {
+      "max": 2.4,
+      "min": 1.9,
+      "unit": "V",
+      "verified": "Forward Voltage 1.9 - 2.4 V @ IF=20 mA"
+     },
+     "extracted": {
+      "parameter_key": "vf",
+      "variant": null,
+      "parameter": "Forward Voltage",
+      "min": 1.9,
+      "typ": null,
+      "max": 2.4,
+      "unit": "V",
+      "test_condition": "IF =20mA",
+      "page": 4,
+      "evidence": "Forward Voltage VF 1.9 2.4 V IF =20mA",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "SMAJ5.0A",
+   "category": "tvs",
+   "fields": {
+    "vbr": {
+     "golden": {
+      "max": 7.0,
+      "min": 6.4,
+      "unit": "V",
+      "verified": "SMAJ5.0A row: VBR 6.40 - 7.00 V"
+     },
+     "extracted": {
+      "parameter_key": "vbr",
+      "variant": null,
+      "parameter": "Breakdown Voltage",
+      "min": 6.4,
+      "typ": null,
+      "max": 7,
+      "unit": "Volts",
+      "test_condition": null,
+      "page": 2,
+      "evidence": "Min.            Max. 6.40 7.00",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    },
+    "vrwm": {
+     "golden": {
+      "typ": 5.0,
+      "unit": "V",
+      "verified": "SMAJ5.0A row: VRWM 5.0 V"
+     },
+     "extracted": {
+      "parameter_key": "vrwm",
+      "variant": null,
+      "parameter": "Working Voltage",
+      "min": 5,
+      "typ": null,
+      "max": null,
+      "unit": "V",
+      "test_condition": null,
+      "page": 1,
+      "evidence": "5.0 = 5.0 VRWM (Volts)",
+      "confidence": "low",
+      "evidence_match": true
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "NCP18XH103F03RB",
+   "category": "thermistor",
+   "fields": {
+    "bval": {
+     "golden": {
+      "max": 3399,
+      "min": 3350,
+      "unit": "K",
+      "verified": "XH code: Nominal B-Constant 3350-3399 K"
+     },
+     "extracted": {
+      "parameter_key": "bval",
+      "variant": null,
+      "parameter": "B-Value",
+      "min": null,
+      "typ": null,
+      "max": null,
+      "unit": "K",
+      "test_condition": null,
+      "page": 4,
+      "evidence": "rTemperature Characteristics Code                             Temperature Characteristics XH                          Nominal B-Constant 3350–3399K",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     "verdict": "missing",
+     "rel_err": null
+    },
+    "r25": {
+     "golden": {
+      "typ": 10000,
+      "unit": "Ω",
+      "verified": "Ordering code 103 = 10 kOhm at 25 C"
+     },
+     "extracted": {
+      "parameter_key": "r25",
+      "variant": null,
+      "parameter": "Resistance at 25°C",
+      "min": null,
+      "typ": 10,
+      "max": null,
+      "unit": "kΩ",
+      "test_condition": null,
+      "page": 4,
+      "evidence": "Ex.               Code                                         Resistance 103                                          10kΩ",
+      "confidence": "low",
+      "evidence_match": false
+     },
+     "verdict": "correct",
+     "rel_err": 0.0
+    }
+   }
+  },
+  {
+   "mpn": "BLM18AG601SN1D",
+   "category": "ferrite",
+   "fields": {},
+   "blocked": "Datasheet URL contains a '#' character; the SpecLens PDF proxy returns upstream 403 for it, so this part cannot be fetched through the product pipeline. Excluded from scoring; tracked as a known blind spot."
+  }
+ ]
+}

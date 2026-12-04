@@ -56,8 +56,18 @@ Prerequisites: a Cloudflare account, a [Mouser Search API](https://www.mouser.co
 src/worker.js        the entire application: UI + API routes, single file
 docs/                architecture and category reference
 data/demo_data.json  source data for the 8 preset demo parts
+eval/                extraction evaluation: golden set, harness, reports
 CHANGELOG.md         what changed in each version
 ```
+
+## Evaluation
+
+The extraction layer is measured, not just demoed. `eval/` holds a golden
+set of 14 real datasheets whose deciding parameters were hand-verified from
+the datasheet text, a harness that runs the production `/api/extract`
+endpoint against them, and the scored reports. First run (2026-12-05):
+**28/32 fields correct (87.5%)**, field recall 93.8%, with a written error
+analysis of every miss — see [eval/REPORT.md](eval/REPORT.md).
 
 ## Known limitations
 

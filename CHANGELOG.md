@@ -4,6 +4,17 @@ All notable changes to SpecLens are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Extraction evaluation harness (`eval/`): a golden set of 14 real
+  datasheets with hand-verified parameters, a scorer for the production
+  `/api/extract` endpoint, and the first scored report — 28/32 fields
+  correct (87.5%), field recall 93.8%, with error analysis of all 4 misses
+  and the ferrite-bead blind spot (datasheet URL containing `#`) tracked
+  explicitly.
+
 ## [1.0.0] - 2026-12-05
 
 First version backed up to GitHub. This is the exact source of the live,
