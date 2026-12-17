@@ -4,7 +4,22 @@ SpecLens is a single Cloudflare Worker (`src/worker.js`) that serves both
 the web UI and the JSON API. There is no build step and no framework; the
 frontend is one HTML document embedded in the Worker source.
 
-## Pipeline
+## Two flows in this backup
+
+The page intentionally contains two search boxes:
+
+1. **DigiKey main flow** — low-cost screening with structured parameters,
+   candidate grading, difference comparison and a customer-reply draft.
+   It makes no Workers AI call.
+2. **Datasheet evidence flow** — the original Mouser identity match,
+   datasheet parsing and AI parameter extraction described below.
+
+The split exists because repeated datasheet-flow analyses exhausted the
+Workers AI free allocation during testing. See
+[digikey-validation.md](digikey-validation.md) for measurements and known
+grading defects.
+
+## Datasheet evidence pipeline
 
 1. **Identity match** — `POST /api/mouser` proxies a Mouser product lookup
    through a service binding (`MOUSER`). It returns the manufacturer,
@@ -73,6 +88,8 @@ individually.
 | `MOUSER` | Service binding to the Mouser product-lookup Worker |
 | `MOUSER_SEARCH_KEY` | Mouser Search API key (candidate recall) |
 | `DOCLING_URL` | Optional Docling endpoint override (empty = default) |
+| `DIGIKEY_CLIENT_ID` | DigiKey API client ID, encrypted Worker secret |
+| `DIGIKEY_CLIENT_SECRET` | DigiKey API client secret, encrypted Worker secret |
 
 The shared lookup Worker behind `MOUSER` is infrastructure, not part of
 this repository, and must not be modified by work on SpecLens.
@@ -83,5 +100,5 @@ this repository, and must not be modified by work on SpecLens.
 - HTTP 200 is never treated as proof of a valid PDF; content is checked
   before parsing, and 0 extracted parameters is never reported as
   "datasheet does not exist".
-- No API keys are stored in this repository; the Mouser key exists only as
-  a Worker secret.
+- No API keys are stored in this repository; Mouser and DigiKey credentials
+  exist only as Worker secrets.

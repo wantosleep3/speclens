@@ -7,7 +7,7 @@
 
 SpecLens answers the question FAEs and buyers ask every day: *"This part is unavailable / too expensive / EOL — what can replace it, and can you prove it?"*
 
-Give it an MPN. It identifies the part on Mouser, reads the manufacturer's datasheet, extracts the parameters with page-level evidence, works out which parameters actually decide interchangeability, recalls real candidate parts, and grades every candidate against the original:
+Give it an MPN. The main flow identifies the part on DigiKey, reads structured parameters, recalls same-family candidates, grades them, shows parameter differences and drafts a customer reply without using Workers AI quota. The older Mouser/datasheet evidence flow remains below it for page-level datasheet extraction:
 
 - **Selected per customer MPN** — the original part itself
 - **Alt-same spec** — meets every key parameter, same package class
@@ -18,6 +18,9 @@ Give it an MPN. It identifies the part on Mouser, reads the manufacturer's datas
 **Live demo:** https://datasheet-intelligence.buwygfimb.workers.dev/
 
 ## Features
+
+- **DigiKey main flow** — identity match, structured parameters, graded candidates, click-to-compare difference table and customer-reply draft. No Workers AI call is made in this flow.
+- **Two search boxes by design in this backup** — DigiKey is the low-cost screening flow; the Mouser/datasheet flow below is the evidence flow. The datasheet flow can exhaust the Workers AI free allocation during repeated full-chain tests, which is why DigiKey was tested and promoted.
 
 - **Datasheet-first, not listing-first** — parameters come from the manufacturer's PDF, each with the page it was read from; click a source and the datasheet opens at that page.
 - **14 part categories** — MOSFETs, LDO regulators, op-amps, MLCC capacitors, diodes, BJTs, resistors, inductors, crystals & oscillators, LEDs, TVS / ESD protection, ferrite beads, fuses, thermistors. The category is detected automatically from the distributor's product description.
@@ -48,13 +51,14 @@ Prerequisites: a Cloudflare account, a [Mouser Search API](https://www.mouser.co
    - `MOUSER` — service binding to the Mouser product-lookup Worker
    - `MOUSER_SEARCH_KEY` — secret, your Mouser Search API key (candidate recall)
    - `DOCLING_URL` — optional; leave empty to use the default document-conversion endpoint
+   - `DIGIKEY_CLIENT_ID` / `DIGIKEY_CLIENT_SECRET` — encrypted Worker secrets for the DigiKey Product Information API; never commit their values
 3. Open the Worker URL, type an MPN (try `IRLZ44N` or `IRF540NPBF`), and click **Analyze**.
 
 ## Project layout
 
 ```
 src/worker.js        the entire application: UI + API routes, single file
-docs/                architecture and category reference
+docs/                architecture, category reference and DigiKey validation record
 data/demo_data.json  source data for the 8 preset demo parts
 eval/                extraction evaluation: golden set, harness, reports
 CHANGELOG.md         what changed in each version
@@ -75,6 +79,7 @@ analysis of every miss — see [eval/REPORT.md](eval/REPORT.md).
 - Extraction values can vary slightly between parse paths on multi-variant datasheets (e.g. a series-wide temperature row instead of the exact ordering-code row).
 - The live pipeline uses the Workers AI free allocation (10,000 neurons/day); the preset demo parts are unaffected.
 - Candidate recall reads the first 50 keyword results; same-value parts ranked beyond that are not recalled yet.
+- DigiKey grading is screening, not approval. A known package pin-count mislabel (`SIL3400A-TP`) and Alt-same calibration issues are recorded in [docs/digikey-validation.md](docs/digikey-validation.md).
 
 ## License
 

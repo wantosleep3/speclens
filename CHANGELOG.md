@@ -6,6 +6,39 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-17
+
+### Added
+
+- DigiKey main flow at the top of the page: identity match, structured
+  parameters, graded candidates, difference table and customer-reply draft.
+- Fifteen DigiKey-verified MPN presets in the main-flow input.
+- Validation record in `docs/digikey-validation.md`, including the Workers
+  AI quota defect that motivated the DigiKey flow.
+
+### Changed
+
+- The Mouser/datasheet flow remains available below the DigiKey flow as the
+  evidence flow. This version intentionally has two search boxes.
+- Candidate recall now uses DigiKey leaf-category filtering, specification
+  keyword recall, base-part deduplication, manufacturer limits, hard gates
+  and parallel searches with token caching.
+
+### Verified
+
+- Twelve sample MPNs returned HTTP 200 with 8 candidates each; one invalid
+  MPN returned 404 `not-found`.
+- Browser path verified for `LM1117MPX-3.3/NOPB`: 17 parameters, 8
+  candidates, difference table, candidate switching and reply UI.
+
+### Known issues
+
+- Exact Recall@8 was 2/12 against single predeclared candidates and did
+  not reach the original 10/12 validation line.
+- `SIL3400A-TP` is a known package pin-count mislabel; Alt-same precision
+  still needs tightening and retesting.
+
+
 ### Added
 
 - Extraction evaluation harness (`eval/`): a golden set of 14 real
