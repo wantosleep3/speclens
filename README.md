@@ -7,20 +7,24 @@
 
 SpecLens answers the question FAEs and buyers ask every day: *"This part is unavailable / too expensive / EOL — what can replace it, and can you prove it?"*
 
-Give it an MPN. The main flow identifies the part on DigiKey, reads structured parameters, recalls same-family candidates, grades them, shows parameter differences and drafts a customer reply without using Workers AI quota. The older Mouser/datasheet evidence flow remains below it for page-level datasheet extraction:
+Give it an MPN in the single search box. SpecLens identifies the part on DigiKey, reads structured parameters, shows core/secondary parameter rules with allowed ranges, recalls same-family candidates, grades them, compares parameters side by side (check up to 3 candidates), and drafts a customer reply after you confirm a selection:
 
-- **Selected per customer MPN** — the original part itself
-- **Alt-same spec** — meets every key parameter, same package class
-- **Alt-upgraded spec** — meets every key parameter and beats the original on at least one
-- **Alt-similar spec** — close, but something is missing, unverified, or downgraded
+- **Direct replacement** — core parameters pass, same package
+- **Upgraded** — core parameters pass and at least one is better
+- **Package alternative** — electrically close, different package
+- **Similar** — something is worse, missing, or unverified
 - **Not a replacement** — fails a hard parameter
 
 **Live demo:** https://datasheet-intelligence.buwygfimb.workers.dev/
 
+**Documentation:** [Product document](docs/product.md) · [v1.2.0 release notes](docs/releases/v1.2.0.md) · [Versioning](docs/versioning.md) · [DigiKey validation](docs/digikey-validation.md) · [Changelog](CHANGELOG.md)
+
 ## Features
 
-- **DigiKey main flow** — identity match, structured parameters, graded candidates, click-to-compare difference table and customer-reply draft. No Workers AI call is made in this flow.
-- **Two search boxes by design in this backup** — DigiKey is the low-cost screening flow; the Mouser/datasheet flow below is the evidence flow. The datasheet flow can exhaust the Workers AI free allocation during repeated full-chain tests, which is why DigiKey was tested and promoted.
+- **Single-search workbench** — one MPN box with a category-grouped preset dropdown (about 47 typical parts, 12 categories), clear button, staged progress, and collapsible history.
+- **Parameter rules you can adjust** — core/secondary rules with direction and allowed range; edit in the Control column and Apply to re-grade candidates instantly, without a new search.
+- **Price-aware shortlist** — DigiKey unit-price pills, sort by Match score / Price: low to high / Best value.
+- **Why DigiKey first** — the earlier datasheet-parsing flow can exhaust the Workers AI free allocation during repeated full-chain tests; structured parameters are the low-cost screening layer, datasheet confirmation remains the engineer's final step.
 
 - **Datasheet-first, not listing-first** — parameters come from the manufacturer's PDF, each with the page it was read from; click a source and the datasheet opens at that page.
 - **14 part categories** — MOSFETs, LDO regulators, op-amps, MLCC capacitors, diodes, BJTs, resistors, inductors, crystals & oscillators, LEDs, TVS / ESD protection, ferrite beads, fuses, thermistors. The category is detected automatically from the distributor's product description.

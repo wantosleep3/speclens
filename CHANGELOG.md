@@ -6,6 +6,48 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-18
+
+Release notes: [docs/releases/v1.2.0.md](docs/releases/v1.2.0.md) · Product document: [docs/product.md](docs/product.md) · Versioning: [docs/versioning.md](docs/versioning.md)
+
+### Changed
+
+- Single-search workbench: the page now has one MPN search box on the
+  DigiKey structured-parameter flow. The old second search box is gone
+  from the UI (backend datasheet routes remain).
+- Category preset dropdown: about 47 typical MPNs grouped by 12
+  categories in a multi-column panel, with a clear (x) button.
+- Unit prices from DigiKey shown as small price pills on candidate cards
+  and comparison headers (reference prices; break quantity in tooltip).
+- Staged progress for DigiKey search and AI reply generation.
+- English labels throughout, brand on cards/headers, icon-only copy-MPN.
+- Grade split: Direct replacement / Upgraded / Package alternative /
+  Similar / Not a replacement.
+- Sort toggle: Match score / Price: low to high / Best value.
+- Adjustable parameter rules: Control column with enable/direction/
+  tolerance, staged changes, Apply rules re-grades candidates client-side
+  without a new search, Reset restores defaults.
+- Collapsible search history (localStorage).
+
+### Verified
+
+- 12 fixed samples: 8 candidates each, trap dangerous labels 0,
+  exact Recall@8 still 2/12.
+- Grade distribution over 96 candidates: Direct 10, Upgraded 11,
+  Package alternative 9, Similar 60, Not a replacement 6.
+- 93/96 candidates returned a DigiKey unit price.
+- Browser paths verified: category dropdown, clear, second search,
+  sort switching, Control Apply/Reset re-grading, history, price pills.
+
+### Known issues
+
+- Exact Recall@8 (2/12) still has not reached the 10/12 validation line;
+  grading is screening, not approval.
+- AI-suggested rules for unknown categories fell back to generic rules in
+  live testing; preset rules cover LDO/MOSFET/op-amp, other categories
+  use inferred generic directions.
+- Mobile layout and clipboard write success not yet verified.
+
 ## [1.1.0] - 2026-12-17
 
 ### Added

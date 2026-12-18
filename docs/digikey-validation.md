@@ -13,7 +13,7 @@ for the demo itself.
 The DigiKey flow was therefore tested as the low-cost main flow. It uses
 DigiKey structured parameters first and does not call Workers AI. The older
 Mouser/datasheet flow remains on the page as the evidence flow, so this
-backup intentionally contains two search boxes.
+backup intentionally contained two search boxes (superseded by the v1.2.0 single-search workbench below).
 
 ## What was tested
 
@@ -74,3 +74,30 @@ reply generation work without Workers AI quota. It did not pass the stricter
 grading-validation bar. The next engineering step is package pin-count hard
 gates plus tighter `Alt-same/upgraded` rules, followed by the same
 12-query retest and an Alt-same precision audit.
+
+## v1.2.0 single-search workbench (2026-12-18)
+
+The page was rebuilt as a single-search workbench: category preset
+dropdown (about 47 MPNs, 12 categories), clear button, unit-price
+pills, staged progress, English labels with brand and icon copy,
+five-way grade split (Direct replacement / Upgraded / Package
+alternative / Similar / Not a replacement), Match/Price/Best-value
+sorting, adjustable rules with Apply/Reset client-side re-grading,
+and collapsible history.
+
+Retest on the same 12 fixed samples:
+
+- 8 candidates per sample; trap dangerous labels 0.
+- Exact Recall@8 still 2/12 — the 10/12 validation line is not met.
+- Grade distribution over 96 candidates: Direct 10, Upgraded 11,
+  Package alternative 9, Similar 60, Not a replacement 6
+  (down from 51/96 labelled Alt-same/upgraded in the v3 audit).
+- 93/96 candidates returned a DigiKey unit price.
+- Browser paths verified: dropdown under the search box, clear,
+  second search, sort switching, Control Apply/Reset changing grades
+  without a new search, history, price pills.
+
+Known limits: AI-suggested rules for unknown categories fell back to
+generic inferred rules in live testing; mobile layout and clipboard
+write success are unverified; pinout/footprint still need datasheet
+confirmation.
