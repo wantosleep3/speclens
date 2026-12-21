@@ -27,6 +27,7 @@ The mapping that matters publicly is:
 | 1.0.0 | 2026-12-05 | Mouser/datasheet evidence flow |
 | 1.1.0 | 2026-12-17 | DigiKey main flow + datasheet flow (two search boxes) |
 | 1.2.0 | 2026-12-18 | Single-search workbench |
+| 1.2.1 | 2026-12-21 | Tolerance defaults to ±0% (direction preset, relaxation is the engineer's call) |
 
 A version is only tagged in [CHANGELOG.md](../CHANGELOG.md) after the
 deployed page has been read back and exercised on the real user path.

@@ -6,6 +6,58 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-21
+
+Release notes: [docs/releases/v1.2.1.md](docs/releases/v1.2.1.md) · Product document: [docs/product.md](docs/product.md) · Versioning: [docs/versioning.md](docs/versioning.md)
+
+### Changed
+
+- Rule tolerance now defaults to ±0%. Direction is still preset by
+  convention (not lower / not higher / must equal / near original),
+  but no parameter is pre-relaxed: near-original means exact, a
+  not-lower current rating no longer silently allows −10%, and the
+  allowed-range column shows the strict bound. Relaxing a tolerance
+  in the Control column is the engineer's own decision and stays
+  marked user-adjusted after Apply rules. The rules panel states
+  this in a hint line. Server-side core grading and client-side
+  re-grading now use the same strict default (previously the server
+  allowed a hidden ±10% / ±3% near band and the client pre-applied
+  ±10% slack on Apply).
+
+### Verified
+
+- Rule-evaluation unit cases: 18/18 (near/at-least/at-most/equal at
+  ±0% and at user-set ±10%, allowed-range text).
+- Stability re-run, 33 live searches: the fixed 12-query set twice
+  back to back returned identical top-8 sets, order, grades and
+  scores in 12/12 cases; 8 extra categories (capacitor, diode, BJT,
+  resistor, crystal, LED, TVS, inductor) all returned 8 candidates;
+  one invalid MPN returned an explicit not-found. No errors or
+  timeouts; mean latency about 5–6.5s per search.
+- Fixed set after the change: identity 12/12, trap dangerous labels
+  0/12 (no trap entered the top 8), exact Recall@8 still 2/12,
+  grade distribution over 96 candidates Direct 10 · Upgraded 9 ·
+  Package alternative 8 · Similar 63 · Not a replacement 6,
+  unit-price coverage 93/96.
+- Browser path on the live page: ferrite bead BLM18PG121SN1D shows
+  all tolerances at ±0% with strict allowed ranges; relaxing the
+  impedance row to ±10% and applying marks it user-adjusted;
+  Reset restores ±0%.
+
+### Known issues
+
+- Calibration is uneven across category types: preset
+  LDO/MOSFET/op-amp rules grade Direct in 10/96 candidates, generic
+  inferred rules in 40/64 sampled candidates, so a Direct grade
+  outside the preset categories rests on fewer core parameters.
+- AI-suggested rules for unknown categories still fell back to
+  generic inferred rules in all 8 extra-category samples.
+- Relaxing a tolerance re-grades only the 8 loaded candidates; it
+  does not widen recall, and the relaxation is not saved across
+  page loads.
+- Exact Recall@8 remains 2/12; mobile layout and clipboard write
+  success are still unverified.
+
 ## [1.2.0] - 2026-12-18
 
 Release notes: [docs/releases/v1.2.0.md](docs/releases/v1.2.0.md) · Product document: [docs/product.md](docs/product.md) · Versioning: [docs/versioning.md](docs/versioning.md)

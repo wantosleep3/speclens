@@ -17,7 +17,7 @@ Give it an MPN in the single search box. SpecLens identifies the part on DigiKey
 
 **Live demo:** https://datasheet-intelligence.buwygfimb.workers.dev/
 
-**Documentation:** [Product document](docs/product.md) · [v1.2.0 release notes](docs/releases/v1.2.0.md) · [Versioning](docs/versioning.md) · [DigiKey validation](docs/digikey-validation.md) · [Changelog](CHANGELOG.md)
+**Documentation:** [Product document](docs/product.md) · [v1.2.1 release notes](docs/releases/v1.2.1.md) · [v1.2.0 release notes](docs/releases/v1.2.0.md) · [Versioning](docs/versioning.md) · [DigiKey validation](docs/digikey-validation.md) · [Changelog](CHANGELOG.md)
 
 ## Features
 

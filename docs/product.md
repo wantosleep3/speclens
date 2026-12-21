@@ -112,6 +112,14 @@ unknown categories are designed to be labelled as such; in live
 testing the fallback returned generic rules instead, which the UI
 states honestly.
 
+Direction is preset by engineering convention (current rating not
+lower, DCR not higher, package must equal), but tolerance defaults
+to ±0%: a near-original value is exact until the engineer personally
+relaxes it. How much deviation a circuit accepts is an application
+judgment, so the system never pre-relaxes a parameter — for example
+a 2A current rating means >= 2A, not "1.8A is close enough", and a
+120Ω ferrite bead means = 120Ω until the engineer sets ±10%.
+
 Each core rule can be adjusted in the Control column: enable/disable,
 direction, and tolerance. Changes are staged as *pending* and only
 take effect on **Apply rules**, which re-grades the already-loaded
